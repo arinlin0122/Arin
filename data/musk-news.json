@@ -1,47 +1,68 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-28T20:03:29.913640+00:00",
-  "last_success_at": "2026-11-28T20:03:29.913640+00:00",
+  "attempted_at": "2026-11-29T07:28:53.901515+00:00",
+  "last_success_at": "2026-11-29T07:28:53.901515+00:00",
   "status": "ok",
   "sources": [
     {
       "topic": "Elon Musk",
       "url": "https://news.google.com/rss/search?q=%22Elon+Musk%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-11-28T20:03:29.913640+00:00"
+      "last_success_at": "2026-11-29T07:28:53.901515+00:00"
     },
     {
       "topic": "xAI",
       "url": "https://news.google.com/rss/search?q=%22xAI%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-11-28T20:03:29.913640+00:00"
+      "last_success_at": "2026-11-29T07:28:53.901515+00:00"
     },
     {
       "topic": "Tesla",
       "url": "https://news.google.com/rss/search?q=%22Tesla%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-11-28T20:03:29.913640+00:00"
+      "last_success_at": "2026-11-29T07:28:53.901515+00:00"
     },
     {
       "topic": "SpaceX",
       "url": "https://news.google.com/rss/search?q=%22SpaceX%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-11-28T20:03:29.913640+00:00"
+      "last_success_at": "2026-11-29T07:28:53.901515+00:00"
     },
     {
       "topic": "Neuralink",
       "url": "https://news.google.com/rss/search?q=%22Neuralink%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-11-28T20:03:29.913640+00:00"
+      "last_success_at": "2026-11-29T07:28:53.901515+00:00"
     }
   ],
   "items": [
     {
-      "title": "South Korean Police Are Cracking Down On Tesla Owners Jailbreaking FSD - InsideEVs",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPaFRqOTBsdTF4cmNHZTFGX3BSdFcwZEVqQ2NxNS1Ba3E2cVlwZW42M0VGMlFSX0FLRmNINlBtUDl2SEFUMl9GeUNLZ09VYlNyS1lqWkYyRnJ6OVhXLUc5VWZwdGRCOHMza3k0V2hqTlBXMFpUT3lz?oc=5",
-      "source": "InsideEVs",
-      "topic": "Tesla",
-      "published_at": "2026-11-28T05:29:49+00:00"
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+      "source": "The Washington Post",
+      "topic": "Elon Musk",
+      "published_at": "2026-11-29T05:00:01+00:00"
+    },
+    {
+      "title": "Neuralink says FDA approved its LINK brain implant trial for ALS - The Rundown AI",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rZHFjMFZxbFFCc00wUjNCS1d1b0Z1bXlyT0dKLVZuVjRVakZhdEdiUmxfd3Z2bWlqbFR4NGhiZHFtTHZQUVYwMFNiUWtsQ1hXSzZTMmxxQkt6a1dReXUxQ0xwd05NR2w3LWVlZ0N2N3JQc1RkaENsSA?oc=5",
+      "source": "The Rundown AI",
+      "topic": "Neuralink",
+      "published_at": "2026-11-29T03:02:08+00:00"
+    },
+    {
+      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
+      "source": "CNBC",
+      "topic": "Elon Musk",
+      "published_at": "2026-11-28T23:25:57+00:00"
+    },
+    {
+      "title": "SpaceX scrubs launch for U.S. Space Force’s data network - Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkRRY0w4aXdNS1BpSm9xc2xpOHMtcVpsd3Y2Ny1kSVlxN1dIRTRQQTVrLWZ0bjFPN3FvdFVld016NnN2T3Nud0lSTnhTT3gxNEYxQ0d1bUJSSnFFRERTZ04wSFktWXh0UGJxQXY1ZkdKdkVIU1B0djB6MWs3OHppdy1rd1k0NGVZakloWnlZV1FpSnFoX0llbG5jTHBhVlA4SHhpOTVtbGZTNUlNc1JoaXNJTTk?oc=5",
+      "source": "Spaceflight Now",
+      "topic": "SpaceX",
+      "published_at": "2026-11-28T14:05:09+00:00"
     },
     {
       "title": "Elon Musk says he will expand on Trump Account share donations - CNBC",
@@ -72,6 +93,13 @@
       "published_at": "2026-11-27T09:21:31+00:00"
     },
     {
+      "title": "SpaceX Stock Rises After Elon Musk Pledges Annual Share Giveaway To Every American Child - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHA1RzB6RFRPSDBtOXNkc3dWTGxMQjlscy00ZnktNVdDcldtekQ1VWFfRlFWWEdPdHVQR2xxRnhRcnhGSDYySWJyY0FHb2tST3ZkUGdUT28tSDRhMzdveGtlSmRSekptNmZyQVczdEZGbVhwaU5lRXVzZ2lmNmVoOVBrZUM4VF9PamJTZGxYR3ZsWEx2d2FMSEQ2ME9QSlA2WGpTdDJoOTFkWjdUaHJMeTlYUFlCUjJjaHlWVzJNdGIxWm9UTFktSHZCNFZmYTFFN2dYX1BzVVhEajI5RWdvQUpCMTNMdw?oc=5",
+      "source": "Forbes",
+      "topic": "SpaceX",
+      "published_at": "2026-11-27T09:08:27+00:00"
+    },
+    {
       "title": "Neuralink Brain Chip: 30+ Implants, 0 Specs Disclosed - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzdEZHh6d2ZIVzZJbVNJS05NTXdKb2p4WnZaanFZVWdFZ3k2X3ZIQW1adjItbnF2LVA3b2tOTXFaOWhrZ19veTNVUFZNRzVWQXlLQzIyU0ljaHdmTzFVaDR5Ylc0SUhkdlM4cEtPVDB3WEk5NzZvZ1ZpWGJuaFYzMlZjeHo2V2ZJWHJJak1EazNZTGJkYUE?oc=5",
       "source": "shattered.io",
@@ -100,11 +128,11 @@
       "published_at": "2026-11-26T20:50:38+00:00"
     },
     {
-      "title": "Musk makes $18 billion SpaceX stock pledge for every kid in America - Axios",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9maHp6OXN1a3ZmMDR3a3F6amFwaVF2RnZKRkd0NlMtQmEySkY5LThsd19mNDRsb2VfQjlSWkNzbC01dHd0Vkhqb18yMkFzUm9Kck9TMzZRUFVxRUlNNEdHMU5BNnBFN0FjMTdRc0xXWGpOX0tD?oc=5",
-      "source": "Axios",
+      "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNklmekFZWmFURnFwVlBHa2FlTGZwYkxaSkNSRUxMV2lsanFDc2hkdGF1RGhHWlJoUTBicHFXY1B3dWxHa0xmdU5mYzFBbGpYN3Z5N2xTS2U1bVBJeVZQVHRucldkRVhsVlVfNldnTWpRclIzSjJQa0tMMnBFVGhDTS1HYzdwVlctaXowdDJtdVJaNkxLcXo2Tk9Odi1XZnI0c1JScHZycXhWRUNUZmQ4?oc=5",
+      "source": "Reuters",
       "topic": "SpaceX",
-      "published_at": "2026-11-26T20:13:57+00:00"
+      "published_at": "2026-11-26T20:27:35+00:00"
     },
     {
       "title": "FDA approves Neuralink’s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface - 2 Minute Medicine",
@@ -112,13 +140,6 @@
       "source": "2 Minute Medicine",
       "topic": "Neuralink",
       "published_at": "2026-11-26T19:51:24+00:00"
-    },
-    {
-      "title": "Trump administration approves Elon Musk’s plan for datacenters in space - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFlyVVNLTTZXM1VkZ1BDZnQtX0J4ZERHTVlPTVp0RUJaY21yWW4yOV9tLXdEaC13TjFxdEpEQXJpOEFnRkVocTJTcldpVDNDYXVTUXV3ZGhLY0s3Q0xZc09jczFDUEt3WEVONGxtT3U0RmxwWXFveG9PYnhOR0FoNmZ4Q2hNZzZncDFRanpn?oc=5",
-      "source": "The Guardian",
-      "topic": "Elon Musk",
-      "published_at": "2026-11-26T18:38:00+00:00"
     },
     {
       "title": "Elon Musk and SpaceX pledge two shares per U.S. child in Trump Accounts, doubling his commitment - CBS News",
@@ -142,18 +163,18 @@
       "published_at": "2026-11-26T16:33:03+00:00"
     },
     {
-      "title": "Musk's Neuralink gets FDA approval for brain implant trial - MedWatch",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ya0VZTUloV3V2bEFqR1hLVkZybDNHYU4xSFF2Qm1PaWpQZndNQktiQkJiODJyS3Y5RGx2Mk81T1l4eGdwXzlBVnhoNHREak1kdVFjakotcVBfVTNoTWdRNldyUQ?oc=5",
-      "source": "MedWatch",
-      "topic": "Neuralink",
-      "published_at": "2026-11-26T12:22:48+00:00"
-    },
-    {
       "title": "US authorizes SpaceX to deploy 1 million satellites for AI data centers in space - CNN",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0x2cTY1eldxQW5lTHFueTItMEJDQXlWYXJSLWQzWVdKV3Y5UVNSd2dwMUNCcVNtTTZWLVBZSklFcm11X0JtczRyQzJzV0huclBsZzdKQWJTLUxlOEhxU0tlUndoTFlyWkxIVTF4bGxwM1FWbTBEWjlpTk9oZ1RIaGtmdXVUbjFG?oc=5",
       "source": "CNN",
       "topic": "SpaceX",
       "published_at": "2026-11-26T12:20:55+00:00"
+    },
+    {
+      "title": "Suit alleges Louisiana land deal between SpaceX and ExxonMobil violates open meetings law - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcm8tVTdfTzZTclNEZTBQSUNvVmF4R3pPcEltZE50NGV3VnloV0NWZ0dVb01xMXBjdlpFbGJGYTZCUE1RdjZQNjYweFlVUWw4YkxkR3JSWmlOaE1CX2ZTM185Q2p5ZHUxMVBsaWYybGZLTjlQUGRpQlJiVVdEVU5ObWtDMG5xM1VXV3ZpcDJadU9ZdWVaZ1Rrcg?oc=5",
+      "source": "The Guardian",
+      "topic": "SpaceX",
+      "published_at": "2026-11-26T12:02:00+00:00"
     },
     {
       "title": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial - Gizmodo",
@@ -170,25 +191,11 @@
       "published_at": "2026-11-26T09:42:42+00:00"
     },
     {
-      "title": "Elon Musk Says Every American Child Will Receive Two SpaceX Shares—Here’s When - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFI0elF5RGV6RXZPM0lCUVlmN1Jwa1I0cHpxRDFhOGc5UGVRaUw3aHFxcU1QTEhpNUxhVVNwaTFPOU1YSzJRUTU1aDBEN3FSbk1Bc25pUDhtYUxPcTk3OTNPZzhHQmRIVGc4X0hmQU04ZVFkM2pNbkJCaWVSZ2pCaFhVVG8yT0g0b0YtREtNSlZFcnFsMk1VaElYeTZZVWtJRDhLV3Z4b1kzNmNXclBOb2k0WTQ2eGpPckxqaHFUNXMzMmhudzRsSmlhRW1HSWV3?oc=5",
-      "source": "Forbes",
-      "topic": "Elon Musk",
-      "published_at": "2026-11-26T08:57:00+00:00"
-    },
-    {
       "title": "Neuralink Receives FDA Approval For 'Pivotal' Brain Implant Trial In ALS Patients - Engadget",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ1ZrSnZRTS1ndFpITTNpLVE2QVlDNkhUTkMzTWZBdmQ5ZVZlRGxMMVlzUzkwOGdjanNHeFVheFV1VlNfUXBjVkxLMElVNllIQ0hMSEVpZ21rT1p5VXdJVzEzNmxIOV9xSEhSVEg2anY5cm9WbXlGd1JWbFVkbE8tSVRtcTBoWERVZ0w1YUtmQzdoS3RLdDNtblh3OTJLX2RKYXpwaDJRNmU?oc=5",
       "source": "Engadget",
       "topic": "Neuralink",
       "published_at": "2026-11-26T07:28:21+00:00"
-    },
-    {
-      "title": "Elon Musk pledges to give two SpaceX shares to every child in the US - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnZKTW81UWpHX3pWOC1MVzlLM3JwaEQycklSMnI2QnQyV0FEVTFVRkpLNjY0UGFFbU1xeFpCQ25LbkJGZERfdzlUc213Y2hLeGYteV9jaVlQZUFyZkpJbEtSNGxNMkZuRjZxdVR4eDdtZDRBZDBuWFR6QjI2RlZRMGZYbDFXb2t2TDE5WGlaaWVVX1lUcGZCeTB1bTNqMlNaeVVhVTh2aWpOSWFNS2JWSF9jM1lLbzdxUjJB?oc=5",
-      "source": "The Guardian",
-      "topic": "Elon Musk",
-      "published_at": "2026-11-26T07:02:00+00:00"
     },
     {
       "title": "Can China gain an edge in brain-computer interface race? Neuralink raises stakes - South China Morning Post",
@@ -205,13 +212,6 @@
       "published_at": "2026-11-26T06:53:09+00:00"
     },
     {
-      "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites - Spaceflight Now",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTVGcmQwYXo0b3pLS1hFRmxuR2RHaXVSOUJycVJtMnNtd1hSdl9MMHJSMWRpaHYwbmhLbzI0WkFRT1NFdTJEd2pIa3pXN3owZ0RYRC1tX09rTGlHTEtvbG1nVlVPbEZZcllRZUlVdEJfVlhjajBKekxHOG1pbzM2VDFhOXVISDNZQTZtYzdIWUx0MVk5eWpLbEQ2Z0ZXOU16d1NPdGVlZDdYNnR6Z0pZd3FYNE9MNmdsdmhrSw?oc=5",
-      "source": "Spaceflight Now",
-      "topic": "SpaceX",
-      "published_at": "2026-11-26T01:29:33+00:00"
-    },
-    {
       "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS - MobiHealthNews",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3c3N252YjdzdTZpR3hXWkN6WnpuVUJ3Q0pmOHRnWjAxT1dXRUZCeC0wbnFpNEY5MWZHc3JPcTdDMUx4UHpVZWk5WmU2YUYyRzR6a2FsQldiSW5fUjlBU3VuTXI5WkJQNHBBN2JXUjlRT1pjUnROckNoRkFvZ1JoaDBsdnpGT3RjU210M0RYSjd0VlFiNWtuSHVYanhvYlNRcTQwbUdxY3BDdw?oc=5",
       "source": "MobiHealthNews",
@@ -226,16 +226,16 @@
       "published_at": "2026-11-26T00:00:00+00:00"
     },
     {
-      "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study - Neuralink",
+      "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study | Updates - Neuralink",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHRPbnJXWmYxWUZSNlBDTElZQlhhLWcxZUVHaVdkU3ZjSGpQVjBxdWNvWUZKV1FRRUh1MkVWLTNYRklyeTRqTjJRLXVnREZiZmlWWTQwMUs4UmUtczJpNV8ycFZ6TFVNOVhuQVNPbE9oRTJLazlxZlBvTTFRRWhRaUZIQ3AyOXVhUFI0MDBuZ3M4c052NFE?oc=5",
       "source": "Neuralink",
       "topic": "Neuralink",
       "published_at": "2026-11-25T22:19:31+00:00"
     },
     {
-      "title": "Neuralink Gets Clearance for Brain-Implant Trial in ALS Patients - Bloomberg.com",
+      "title": "Neuralink Gets Clearance for Brain-Implant Trial in ALS Patients - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWN4ZHluMUFFcjNHN25ObnNSTmIxREtLTUZibEd2dmp2dGhkU2hMY2hwMEY5Z3FHT3R6b2g0eGdvVENyT1gtdVBWUFJ3ZHBZTU5DSHRQLS1lNzlPeHlxckVkM1ZHWkJuMmp4UXE5YkNCZEdDQXZ2ekRnUVg4R2xqemdHcDBkZTRxRF9OY1B6RW1weUlGQ28xWm1NTXlUOFpGOVNDMU9TVDFSNU81dXQwZ1NaZTFXUQ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "topic": "Neuralink",
       "published_at": "2026-11-25T22:06:27+00:00"
     },
@@ -261,25 +261,18 @@
       "published_at": "2026-11-25T19:36:04+00:00"
     },
     {
-      "title": "Green light for Starmind: SpaceX gets approval to deploy 1 million AI satellites - Space",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2NyX0J6T1I2cmJON2R3dVpwM0RFeGdEem9Yb1cyN0R1Ym04UktnRmZuRkJlOU5Mek5sanhRRmFVUHh5c1BkYllaREVmcVhxNVVLQWItUExGTktWc254VDlzMS1FSnZ5ZTFVUlh3S3M0MVA4cEItOWM5WC12RkhOa3JZR1R1bHhDbzlBM0lTd1RTNUZYaTBjRDZ4ZTd1V1EwcFcxR0ZrSkRBRmRCNVFkd25vZnlsSkhhRjJ2RlFJbzBYQlh3ODdOV0xEa3p1SldnaElMV21n?oc=5",
-      "source": "Space",
-      "topic": "SpaceX",
-      "published_at": "2026-11-25T18:49:15+00:00"
-    },
-    {
-      "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVElMeVZGcjdmLW43WEF1YjZPd0JMZHNNVVRteXNfOUl6LXpRVTVGYmwyNWNVUjVvNnpzSV9WWGVjQ3lxU2NhMVoxenpRcF84R3UwRVBBYl9PM2FsWVdsck5hWTFlQ1JrWmZKT1JwMzBvTjg20gF6QVVfeXFMTUFXTTNNRUdwdThhelJBLW9uX2YzZUthSnZDYS1Ub3llY0NfLXljRWpPRmdSeFFqbWo2T1BTQS1RT0M2anRiZWNqQVVpMmRoanhWOXFTTWMxOUlwVWxfank5LU5zYkhjYkpXWDAybjlmUHJmVXRJT3I4RHc?oc=5",
-      "source": "CNBC",
-      "topic": "SpaceX",
-      "published_at": "2026-11-25T18:22:59+00:00"
-    },
-    {
       "title": "The FCC has authorized SpaceX to deploy 1 million satellites - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVA4bVlwQUcwTUx4OXZtYzdfSnc2OUdUdEpJWHBGZDI4YUxNajUxUWI2UTliVFlDSDZvcFF5QVNtc1VKNTA5M3U2QVhLdmtCTXQ4QUhmM1RLaW10ZHZXSm11eWtYemxHSEROendsZTJWRjNIZVJUb0ZCMHJQV1hwUXZQQTdGM2JzZUtvQU5YQ3ZfV0FIWm16ODQya0FmdWpp?oc=5",
       "source": "Ars Technica",
       "topic": "SpaceX",
       "published_at": "2026-11-25T18:22:38+00:00"
+    },
+    {
+      "title": "Trump administration approves Elon Musk’s plan for datacenters in space - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFlyVVNLTTZXM1VkZ1BDZnQtX0J4ZERHTVlPTVp0RUJaY21yWW4yOV9tLXdEaC13TjFxdEpEQXJpOEFnRkVocTJTcldpVDNDYXVTUXV3ZGhLY0s3Q0xZc09jczFDUEt3WEVONGxtT3U0RmxwWXFveG9PYnhOR0FoNmZ4Q2hNZzZncDFRanpn?oc=5",
+      "source": "The Guardian",
+      "topic": "Elon Musk",
+      "published_at": "2026-11-25T18:21:00+00:00"
     },
     {
       "title": "FCC authorizes Elon Musk’s plans for data centers in space - Politico",
@@ -331,6 +324,13 @@
       "published_at": "2026-11-24T20:11:36+00:00"
     },
     {
+      "title": "Former xAI founders are launching a predictive AI startup called Epochal - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92TWNZYU4yUWZhY2JPclFndnM5WTJBY0p6Qk9BbmVhUnFqaGdLajNjM0FFUUs4aklIMENvLWtTWlBCb3I3TFI0eFBVZWdLWnI2QzB2UjJKMXBFRVR0S2ItVVV4ODF5RVNVRlhLVjZiZHZvQQ?oc=5",
+      "source": "Quartz",
+      "topic": "xAI",
+      "published_at": "2026-11-24T20:01:15+00:00"
+    },
+    {
       "title": "xAI co-founders launch Epochal to build predictive AI models - Investing.com",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2NwT2lXRGhnMVA1TlVRUDMyaWNXSm5jaEV6WDlpV2lManh4eWJ5Zkk5eTVWVEZ0bmQtOEtLMFVYOFdkTi1tVHY4TGwzUjEta3pnX2NYOUlXNDFTNWhyOVItZ0dRQkVHNGNZdEk5OVp3VnBmVnVSdmRNRHl1TXp3NTUtRmdmQ1pxSUFOaGwwTmJueU5QTzJlYXgzTFppcE9Ka2c5a2FOTHVpbVVCNHJnM1FVQUFXcnhadmhtZm5sa2o?oc=5",
       "source": "Investing.com",
@@ -338,11 +338,11 @@
       "published_at": "2026-11-24T19:29:29+00:00"
     },
     {
-      "title": "Three xAI co-founders launch Epochal, backed by $100 million from Guodong Zhang - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWRrYlZEbjNSbV9fYnBwamt5VG1pc2owcGtZZHNEaktpS1lTTUowREVDRzF0RDZWbDI4YTFJMms0eWozZF9KS0dQM1hjLXppaTJEcHlnUW9wa3MzU1gyeHVOaGQ1TXhZLUpqS254SW5VMURzdl9jNk5hZmVZMmVFUU1yYlhkMlp2RGxMNVhuU1I2T0hJcjhNNTk0VUlQSnowcnJzS194TEQ?oc=5",
-      "source": "Startup Fortune",
-      "topic": "xAI",
-      "published_at": "2026-11-24T19:07:56+00:00"
+      "title": "Possible Tesla merger could aid SpaceX's S&P 500 entry, ⁠J.P. Morgan says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeF9US0dlUFQ3RDhYOXdRbUlzYkJOQlhGdWdVTm02VjVUbkVlRFIxb0F5RFZNTEZTRndBcXcxWGtYa2lfTTAtTjJSN1MwSFRSYXdDSGJuM3RRSnlDTVZwVk1nNTJmeDdKUEp1VDd4enBsR2FTcG5uR3g1Z3lYLWdickFodnd5Q1pVejM1OTJ5cE5oZDBWdUE4c2F0bktTVlRNY185LThMaENJVWNpbG1IUERZbnJCMER2R2p0NQ?oc=5",
+      "source": "Reuters",
+      "topic": "Tesla",
+      "published_at": "2026-11-24T17:45:22+00:00"
     },
     {
       "title": "Elon Musk asks US appeals court to throw out Twitter fraud verdict - Reuters",
@@ -408,11 +408,25 @@
       "published_at": "2026-11-24T04:05:00+00:00"
     },
     {
+      "title": "Sexual images from Elon Musk’s AI chatbot harmed consumers, Oregon and Virginia AGs argue - Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDAwNHJrSkdrTXRUS0otVTRVZTNFOUFJcTNBbnVxQURwaWFkRnZfSWoxWE1FakJmbkExeEFwYS1xaGhEX1YzOTNzMUJ3ekpwWlNyOHI2NTZCNGYwWFVmRVZJbHJ3V0VuanJjdTNWR1MwcS1LaWFtOUlDVkVnNGpGNGc1UDNQcUZPRk5OS180ejN6dmhvczF4RVdtMlQ2M3V5UllINlFWTlRSZw?oc=5",
+      "source": "Oregon Public Broadcasting - OPB",
+      "topic": "Elon Musk",
+      "published_at": "2026-11-24T02:03:06+00:00"
+    },
+    {
       "title": "SpaceX launches classified payload for the U.S. Space Force - Spaceflight Now",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcy1uWmpNVXJlZTFGVHlxQUNqSG1nRllpUnBTVWh2d2RZWUVqWF9oVlBEeW9KU0s2YUNQTk41ejFJLTlxMGJhZDA5QjVjZ2lYVmxmR0NwcUtHUHBxb0RpTEFNSm5XWGJEenlha05RYXlXSmVZdDEwaU1vdklmZlZITW1iSUdMUi03bFJwOWJDQ2JibmVPR09LXzRnc0NOVGVCZ1l3WU5udnpFT2FRMElKUm5KZy0?oc=5",
       "source": "Spaceflight Now",
       "topic": "SpaceX",
       "published_at": "2026-11-23T22:21:32+00:00"
+    },
+    {
+      "title": "Virginia AG sues SpaceX, X and xAI over Grok explicit AI images - FOX 5 DC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10OW10YjA4Q2hVN18yLTVBSlpHX3FEZ1NnYTI2WTQza3c2SktMel8xMmxXZmVOS1NHX0VBVUN3a3JiNUxDNFlESEt5S1lOM1hKeTRacFhfNExncFZhRmfSAWNBVV95cUxOM2VweTZEdm5mQWhwYlQzX3doYzRYNHNZdmtLVWdUTzhxMmJLWGhiMjFBNTE1RkxJbXVBYVFMQktmYkpKSXRBUlc3cnJ3YzJjeTJNbGZJOU0ycHQyWGRkRzBsSmc?oc=5",
+      "source": "FOX 5 DC",
+      "topic": "xAI",
+      "published_at": "2026-11-23T22:07:22+00:00"
     },
     {
       "title": "Tesla’s Latest Edition of Its Driver-Assistance Software Now Looks Like a Video Game - Car and Driver",
@@ -441,20 +455,6 @@
       "source": "Business Insider",
       "topic": "Tesla",
       "published_at": "2026-11-23T20:51:00+00:00"
-    },
-    {
-      "title": "Oregon and Virginia AGs sue xAI and X over Grok’s failure to stop CSAM - KTVZ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmxWREVqN1NkR3FaWXlYZFdEMkpPQlJ6NVBXSjQ5MVMtclFHZnhXVUkyRW1ZNU5xeVVJT3FqSzRLXzY3Q2RlM1ZCZ2FXaW9STUpNUDAyalU0S2p4bXo3OTMwNW50REtqQTZYNmhhUnkxVzQ2VEwxRDMyMzBrZTlNOHRqRHlYVkhGdFNVZG9qc2lnaG5OUjJHS2pydUZOc2FBLTVidEFn?oc=5",
-      "source": "KTVZ",
-      "topic": "xAI",
-      "published_at": "2026-11-23T17:00:40+00:00"
-    },
-    {
-      "title": "Musk’s xAI Sued by Virginia, Oregon Over Deepfake AI Porn Claims - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2JjWThXWVJfZlNSbUEta1A1UGdPVm10RVJ2Y19hVjlLYklsalJlWVVpLUZtSHdkaTg4Y2lPeGZrMTduNjVmRXpKdmZKSnFFR1p6ekxfeUFkN3BraWVPczlDaGRRTVdja1NTY3dmVzIzS1Q2SF9mOW1jUWFlcDJScW9kTGZUMXVWWGwycGNNTmdSbmxEMUFzREViNzljYlZxcWk1aFR4UUJub0ItSWEteWV0QWM?oc=5",
-      "source": "Bloomberg.com",
-      "topic": "xAI",
-      "published_at": "2026-11-23T16:20:57+00:00"
     }
   ]
 }
