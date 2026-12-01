@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T04:21:36.016928+00:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T11:57:59.397418+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "AI and the Burden of Thinking",
+      "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
-      "source": "journal.nyphilosophy.org",
-      "date": "2026-11-30"
+      "url": "https://compo.tv/w/fast-fable",
+      "source": "compo.tv",
+      "date": "2026-12-01"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "title": "Freedoms of the Air",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/insanai/sibuna",
-      "source": "github.com",
-      "date": "2026-11-30"
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
+      "source": "en.wikipedia.org",
+      "date": "2026-12-01"
     },
     {
       "type": "待核实线索",
-      "title": "WPML vs. Gato: what it's like to translate a WooCommerce shop with each",
+      "title": "Don't blame the AI for the accident. Blame its tools",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://gatoaitranslations.com/blog/wpml-vs-gato-ai-translations",
-      "source": "gatoaitranslations.com",
-      "date": "2026-11-30"
+      "url": "https://prspktvs.github.io/helios9-demo/",
+      "source": "prspktvs.github.io",
+      "date": "2026-12-01"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
+      "title": "AI Product Development Costs in the US: From MVP to Production",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
-      "source": "apps.apple.com",
-      "date": "2026-11-30"
+      "url": "https://geekyants.com/blog/ai-product-development-cost-in-the-usa-mvp-production-build-team-cloud-and-maintenance",
+      "source": "geekyants.com",
+      "date": "2026-12-01"
     },
     {
       "type": "待核实线索",
-      "title": "We Built an AI Coworker at YC That You Can Use for Free [video]",
+      "title": "The Internet is officially dead, killed by AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
-      "source": "www.youtube.com",
-      "date": "2026-11-30"
+      "url": "https://twitter.com/petershor1/status/2127195683803586799",
+      "source": "twitter.com",
+      "date": "2026-12-01"
     },
     {
       "type": "待核实线索",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "title": "There Is No MCP Server for the Universe",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "source": "arxiv.org",
-      "date": "2026-11-30"
+      "url": "https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe",
+      "source": "aidid.substack.com",
+      "date": "2026-12-01"
     }
   ],
   "candidate_count": 12
