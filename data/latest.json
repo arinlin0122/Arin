@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T11:57:59.397418+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T18:20:41.604768+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Show HN: Fast and Fable – Drifting racing game in half a megabyte",
+      "title": "Scary pace of AI needs more intelligent oversight, less self-policing",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://compo.tv/w/fast-fable",
-      "source": "compo.tv",
-      "date": "2026-12-01"
+      "url": "https://www.reuters.com/legal/litigation/scary-pace-ai-needs-more-intelligent-oversight-less-self-policing-says-kraft-2026-12-02/",
+      "source": "www.reuters.com",
+      "date": "2026-12-02"
     },
     {
       "type": "待核实线索",
-      "title": "Freedoms of the Air",
+      "title": "Devin Gets a GPU",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
-      "source": "en.wikipedia.org",
-      "date": "2026-12-01"
+      "url": "https://devin.ai/blog/devin-gets-a-gpu",
+      "source": "devin.ai",
+      "date": "2026-12-02"
     },
     {
       "type": "待核实线索",
-      "title": "Don't blame the AI for the accident. Blame its tools",
+      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://prspktvs.github.io/helios9-demo/",
-      "source": "prspktvs.github.io",
-      "date": "2026-12-01"
+      "url": "https://pumpup.com",
+      "source": "pumpup.com",
+      "date": "2026-12-02"
     },
     {
       "type": "待核实线索",
-      "title": "AI Product Development Costs in the US: From MVP to Production",
+      "title": "Perplexity defended against an autonomous AI attacker",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://geekyants.com/blog/ai-product-development-cost-in-the-usa-mvp-production-build-team-cloud-and-maintenance",
-      "source": "geekyants.com",
-      "date": "2026-12-01"
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "source": "www.perplexity.ai",
+      "date": "2026-12-02"
     },
     {
       "type": "待核实线索",
-      "title": "The Internet is officially dead, killed by AI",
+      "title": "Gemini 4 Live",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://twitter.com/petershor1/status/2127195683803586799",
-      "source": "twitter.com",
-      "date": "2026-12-01"
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "source": "aistudio.google.com",
+      "date": "2026-12-02"
     },
     {
       "type": "待核实线索",
-      "title": "There Is No MCP Server for the Universe",
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://aidid.substack.com/p/there-is-no-mcp-server-for-the-universe",
-      "source": "aidid.substack.com",
-      "date": "2026-12-01"
+      "url": "https://getresident.app",
+      "source": "getresident.app",
+      "date": "2026-12-02"
     }
   ],
   "candidate_count": 12
