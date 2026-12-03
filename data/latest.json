@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-02T18:20:41.604768+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T22:11:08.170156+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Scary pace of AI needs more intelligent oversight, less self-policing",
+      "title": "NY State Issues 5 Year Ban on AI Chatbot Toys",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.reuters.com/legal/litigation/scary-pace-ai-needs-more-intelligent-oversight-less-self-policing-says-kraft-2026-12-02/",
-      "source": "www.reuters.com",
-      "date": "2026-12-02"
+      "url": "https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/",
+      "source": "www.techdirt.com",
+      "date": "2026-12-03"
     },
     {
       "type": "待核实线索",
-      "title": "Devin Gets a GPU",
+      "title": "Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://devin.ai/blog/devin-gets-a-gpu",
-      "source": "devin.ai",
-      "date": "2026-12-02"
+      "url": "https://github.com/ADevBelgie/zmb-audit",
+      "source": "github.com",
+      "date": "2026-12-03"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://pumpup.com",
-      "source": "pumpup.com",
-      "date": "2026-12-02"
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "source": "mistral.ai",
+      "date": "2026-12-03"
     },
     {
       "type": "待核实线索",
-      "title": "Perplexity defended against an autonomous AI attacker",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "source": "www.perplexity.ai",
-      "date": "2026-12-02"
+      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "source": "www.nytimes.com",
+      "date": "2026-12-03"
     },
     {
       "type": "待核实线索",
-      "title": "Gemini 4 Live",
+      "title": "AI Doesn't Mean What You Think It Does",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
-      "source": "aistudio.google.com",
-      "date": "2026-12-02"
+      "url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
+      "source": "cameronmpalmer.com",
+      "date": "2026-12-03"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "title": "Mistral to release crash prediction AI model",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://getresident.app",
-      "source": "getresident.app",
-      "date": "2026-12-02"
+      "url": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
+      "source": "www.wsj.com",
+      "date": "2026-12-03"
     }
   ],
   "candidate_count": 12
