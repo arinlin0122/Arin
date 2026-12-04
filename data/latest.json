@@ -1,67 +1,67 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T22:11:08.170156+00:00",
+  "generated_at": "2026-12-04T11:35:38.671778+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "NY State Issues 5 Year Ban on AI Chatbot Toys",
+      "title": "\"Rewrite this as a new ordinance\": Inside ChatGPT transcripts of a city manager",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/",
-      "source": "www.techdirt.com",
-      "date": "2026-12-03"
+      "url": "https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws",
+      "source": "www.transformernews.ai",
+      "date": "2026-12-04"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code",
+      "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/ADevBelgie/zmb-audit",
-      "source": "github.com",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "source": "mistral.ai",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-      "source": "www.nytimes.com",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "待核实线索",
-      "title": "AI Doesn't Mean What You Think It Does",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/",
-      "source": "cameronmpalmer.com",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Mistral to release crash prediction AI model",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
       "source": "www.wsj.com",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: PlugVet, A to D grades for 16,000 MCP servers and AI plugins",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://plugvet.com/",
+      "source": "plugvet.com",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://www.padar.ai/",
+      "source": "www.padar.ai",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Open problems in science in the time of AI",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://aisciencetracker.org/research-problems.html",
+      "source": "aisciencetracker.org",
+      "date": "2026-12-04"
+    },
+    {
+      "type": "待核实线索",
+      "title": "MemeReel-Turn your photo into an AI meme video",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://www.memereel.io/",
+      "source": "www.memereel.io",
+      "date": "2026-12-04"
     }
   ],
   "candidate_count": 12
