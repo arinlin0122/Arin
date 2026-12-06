@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T04:33:17.523069+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:06:48.624072+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Working as Intended – A pivotal moment in AI music creation?",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y",
-      "source": "www.youtube.com",
-      "date": "2026-12-05"
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "microsoft.ai",
+      "date": "2026-12-06"
     },
     {
       "type": "待核实线索",
-      "title": "'Like Being Friends with Your Drug Dealer': Inside AA for AI",
+      "title": "Time to Replace the Managers with AI?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source": "www.wired.com",
-      "date": "2026-12-05"
+      "url": "https://openexecutive.ai",
+      "source": "openexecutive.ai",
+      "date": "2026-12-06"
     },
     {
       "type": "待核实线索",
-      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+      "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
-      "source": "www.latimes.com",
-      "date": "2026-12-05"
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "source": "www.theguardian.com",
+      "date": "2026-12-06"
     },
     {
       "type": "待核实线索",
-      "title": "Wall St has new name for dotcom-bubble-bursting playbook: 'The toothpaste rally'",
+      "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://fortune.com/2026/12/04/toothpaste-rally-consumer-staples-ai-selloff-buffett-indicator/",
-      "source": "fortune.com",
-      "date": "2026-12-05"
+      "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+      "source": "www.independent.co.uk",
+      "date": "2026-12-06"
     },
     {
       "type": "待核实线索",
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "title": "How AI Is Changing the Value of Engineering, Sales, and Experience",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "source": "www.bloomberg.com",
-      "date": "2026-12-05"
+      "url": "https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/",
+      "source": "www.forbes.com",
+      "date": "2026-12-06"
     },
     {
       "type": "待核实线索",
-      "title": "YT Keys for Streaming Keyboard Shortcuts for Netflix and Prime Video",
+      "title": "How AI Innovation Becomes Geopolitical Power",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://l.meta.ai/?u=https%3A%2F%2Faddons.mozilla.org%2Fen-US%2Ffirefox%2Faddon%2Fyt-keys-for-streaming%2F&h=AUCPzxwMO-Z5JwCkJfepFUJsuW2qQra0XzeWegPy5e8uDNjJax-fax3VpsATfvGEKwVAFEX4hFKnnuvwpZJ5yThiENgVCfUEHxvg3KzRp9OtlK720IZq8w",
-      "source": "l.meta.ai",
-      "date": "2026-12-05"
+      "url": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
+      "source": "www.foreignaffairs.com",
+      "date": "2026-12-06"
     }
   ],
   "candidate_count": 12
