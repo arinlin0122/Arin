@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T04:06:48.624072+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:22:33.911213+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title": "How YouTube is protecting and rewarding artists as AI changes music",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "source": "microsoft.ai",
-      "date": "2026-12-06"
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "source": "blog.youtube",
+      "date": "2026-12-07"
     },
     {
       "type": "待核实线索",
-      "title": "Time to Replace the Managers with AI?",
+      "title": "Show HN: SplitNest – The Windows terminal workspace built for AI coding agents",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://openexecutive.ai",
-      "source": "openexecutive.ai",
-      "date": "2026-12-06"
+      "url": "https://github.com/chafian/splitnest",
+      "source": "github.com",
+      "date": "2026-12-07"
     },
     {
       "type": "待核实线索",
-      "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+      "title": "Show HN: HackTheNews.app v3 – News and Research Paper AI summaries, and more",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-      "source": "www.theguardian.com",
-      "date": "2026-12-06"
+      "url": "https://hackthenews.app/",
+      "source": "hackthenews.app",
+      "date": "2026-12-07"
     },
     {
       "type": "待核实线索",
-      "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+      "title": "Meta Ordered to Protect Users from A.I. Scams on Instagram and Facebook",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
-      "source": "www.independent.co.uk",
-      "date": "2026-12-06"
+      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "source": "www.nytimes.com",
+      "date": "2026-12-07"
     },
     {
       "type": "待核实线索",
-      "title": "How AI Is Changing the Value of Engineering, Sales, and Experience",
+      "title": "States Require Companies to Admit AI Is Taking Your Job in Layoffs",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.forbes.com/sites/dianehamilton/2026/12/03/how-ai-is-changing-the-value-of-engineering-sales-and-experience/",
-      "source": "www.forbes.com",
-      "date": "2026-12-06"
+      "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
+      "source": "www.newsweek.com",
+      "date": "2026-12-07"
     },
     {
       "type": "待核实线索",
-      "title": "How AI Innovation Becomes Geopolitical Power",
+      "title": "Gotta learn to ask the right questions",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
-      "source": "www.foreignaffairs.com",
-      "date": "2026-12-06"
+      "url": "https://fieldmappings.com/blog/2026/security-questions-to-ask-your-ai-agent",
+      "source": "fieldmappings.com",
+      "date": "2026-12-07"
     }
   ],
   "candidate_count": 12
