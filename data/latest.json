@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T04:22:33.911213+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:22:02.835344+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "How YouTube is protecting and rewarding artists as AI changes music",
+      "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
-      "source": "blog.youtube",
-      "date": "2026-12-07"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Show HN: SplitNest – The Windows terminal workspace built for AI coding agents",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/chafian/splitnest",
+      "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
       "source": "github.com",
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: HackTheNews.app v3 – News and Research Paper AI summaries, and more",
+      "title": "Taking down Huang was about his support for open-weight AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://hackthenews.app/",
-      "source": "hackthenews.app",
-      "date": "2026-12-07"
+      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+      "source": "twitter.com",
+      "date": "2026-12-08"
     },
     {
       "type": "待核实线索",
-      "title": "Meta Ordered to Protect Users from A.I. Scams on Instagram and Facebook",
+      "title": "PostmarketOS/Nura No-AI policy is a mistake",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-      "source": "www.nytimes.com",
-      "date": "2026-12-07"
+      "url": "https://befinitiv.wordpress.com/2026/12/05/postmarketos-nura-no-ai-policy-is-a-mistake/",
+      "source": "befinitiv.wordpress.com",
+      "date": "2026-12-08"
     },
     {
       "type": "待核实线索",
-      "title": "States Require Companies to Admit AI Is Taking Your Job in Layoffs",
+      "title": "Google doubles API prices for Gemini coding models",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.newsweek.com/these-states-require-companies-to-admit-ai-is-taking-your-job-in-layoffs-12791895",
-      "source": "www.newsweek.com",
-      "date": "2026-12-07"
+      "url": "https://aistudio.google.com/docs/pricing",
+      "source": "aistudio.google.com",
+      "date": "2026-12-08"
     },
     {
       "type": "待核实线索",
-      "title": "Gotta learn to ask the right questions",
+      "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://fieldmappings.com/blog/2026/security-questions-to-ask-your-ai-agent",
-      "source": "fieldmappings.com",
-      "date": "2026-12-07"
+      "url": "https://browsesafe.perplexity.ai/leaderboard/",
+      "source": "browsesafe.perplexity.ai",
+      "date": "2026-12-08"
+    },
+    {
+      "type": "待核实线索",
+      "title": "AI tries pronouncing WWE and goes insane for 2 minutes [video]",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://www.youtube.com/watch?v=Y2imZHtompM",
+      "source": "www.youtube.com",
+      "date": "2026-12-08"
     }
   ],
   "candidate_count": 12
