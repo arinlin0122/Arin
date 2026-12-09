@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:22:02.835344+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:46:08.610556+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "source": "www.theguardian.com",
+      "date": "2026-12-09"
+    },
+    {
+      "type": "待核实线索",
+      "title": "RealWorkDecision: Evaluating AI models' ability in real-world workplace settings",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
+      "source": "www.micro1.ai",
+      "date": "2026-12-09"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Microsoft President Warns AI Agents Are Using a Language Humans Can't Understand",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "source": "blogs.microsoft.com",
+      "date": "2026-12-09"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: Rankpup|AI SEO agent that deletes links it cannot verify",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://rankpup.com",
+      "source": "rankpup.com",
+      "date": "2026-12-09"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: ponytail-sec – security review skills for AI coding agents",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://github.com/andypitcher/ponytail-sec",
       "source": "github.com",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     {
       "type": "待核实线索",
-      "title": "Taking down Huang was about his support for open-weight AI",
+      "title": "Why AI Has DHH Working 16-Hour Days [video]",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
-      "source": "twitter.com",
-      "date": "2026-12-08"
-    },
-    {
-      "type": "待核实线索",
-      "title": "PostmarketOS/Nura No-AI policy is a mistake",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://befinitiv.wordpress.com/2026/12/05/postmarketos-nura-no-ai-policy-is-a-mistake/",
-      "source": "befinitiv.wordpress.com",
-      "date": "2026-12-08"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Google doubles API prices for Gemini coding models",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://aistudio.google.com/docs/pricing",
-      "source": "aistudio.google.com",
-      "date": "2026-12-08"
-    },
-    {
-      "type": "待核实线索",
-      "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://browsesafe.perplexity.ai/leaderboard/",
-      "source": "browsesafe.perplexity.ai",
-      "date": "2026-12-08"
-    },
-    {
-      "type": "待核实线索",
-      "title": "AI tries pronouncing WWE and goes insane for 2 minutes [video]",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=Y2imZHtompM",
+      "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
       "source": "www.youtube.com",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     }
   ],
   "candidate_count": 12
