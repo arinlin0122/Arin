@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:46:08.610556+00:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:22:32.469989+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "title": "Ideogram – First open-weight image model for precise edits",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "source": "www.theguardian.com",
-      "date": "2026-12-09"
+      "url": "https://ideogram.ai/models/4.6-dev/",
+      "source": "ideogram.ai",
+      "date": "2026-12-10"
     },
     {
       "type": "待核实线索",
-      "title": "RealWorkDecision: Evaluating AI models' ability in real-world workplace settings",
+      "title": "Show HN: Millisecond sandboxes for AI agents (V8 isolates → microVMs)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.micro1.ai/benchmarks/real-work-decision",
-      "source": "www.micro1.ai",
-      "date": "2026-12-09"
+      "url": "https://podyard.dev",
+      "source": "podyard.dev",
+      "date": "2026-12-10"
     },
     {
       "type": "待核实线索",
-      "title": "Microsoft President Warns AI Agents Are Using a Language Humans Can't Understand",
+      "title": "Shell2Doom – AI Deployed Doom on Rooted Cisco IP Phones",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "source": "blogs.microsoft.com",
-      "date": "2026-12-09"
+      "url": "https://blog.mantrainfosec.com/blog/19/shell2doom-ai-deployed-doom-on-rooted-cisco-ip-phones",
+      "source": "blog.mantrainfosec.com",
+      "date": "2026-12-10"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Rankpup|AI SEO agent that deletes links it cannot verify",
+      "title": "AI judges may favor machine-written text once AI joins the pool of writers",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://rankpup.com",
-      "source": "rankpup.com",
-      "date": "2026-12-09"
+      "url": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
+      "source": "mendoza.nd.edu",
+      "date": "2026-12-10"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: ponytail-sec – security review skills for AI coding agents",
+      "title": "Slop Sans: AI's favorite font, now available to humans",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/andypitcher/ponytail-sec",
-      "source": "github.com",
-      "date": "2026-12-09"
+      "url": "https://www.mixfont.com/experiments/slop-sans",
+      "source": "www.mixfont.com",
+      "date": "2026-12-10"
     },
     {
       "type": "待核实线索",
-      "title": "Why AI Has DHH Working 16-Hour Days [video]",
+      "title": "How to Become a Valuable Developer in the AI Era",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
-      "source": "www.youtube.com",
-      "date": "2026-12-09"
+      "url": "https://arquivolivre.com.br/how-to-become-a-valuable-developer-in-the-ai-era-e8ff0b317d1d",
+      "source": "arquivolivre.com.br",
+      "date": "2026-12-10"
     }
   ],
   "candidate_count": 12
