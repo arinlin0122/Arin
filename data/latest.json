@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:22:32.469989+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:10:20.733524+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Ideogram – First open-weight image model for precise edits",
+      "title": "ESLint Ends Paid Contributor Program as AI Upends Open Source Collaboration",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://ideogram.ai/models/4.6-dev/",
-      "source": "ideogram.ai",
-      "date": "2026-12-10"
+      "url": "https://socket.dev/blog/eslint-ends-paid-contributor-program",
+      "source": "socket.dev",
+      "date": "2026-12-11"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Millisecond sandboxes for AI agents (V8 isolates → microVMs)",
+      "title": "AI is about to bestow income inequality we've never seen before",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://podyard.dev",
-      "source": "podyard.dev",
-      "date": "2026-12-10"
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "www.theguardian.com",
+      "date": "2026-12-11"
     },
     {
       "type": "待核实线索",
-      "title": "Shell2Doom – AI Deployed Doom on Rooted Cisco IP Phones",
+      "title": "Early career researcher responses to AI in math",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://blog.mantrainfosec.com/blog/19/shell2doom-ai-deployed-doom-on-rooted-cisco-ip-phones",
-      "source": "blog.mantrainfosec.com",
-      "date": "2026-12-10"
+      "url": "https://arxiv.org/abs/2610.40584",
+      "source": "arxiv.org",
+      "date": "2026-12-11"
     },
     {
       "type": "待核实线索",
-      "title": "AI judges may favor machine-written text once AI joins the pool of writers",
+      "title": "Show HN: Suvereo, a self-hosted framework for AI agents built on Django",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://mendoza.nd.edu/news-stories/all-news-stories/who-watches-ai-watchmen",
-      "source": "mendoza.nd.edu",
-      "date": "2026-12-10"
+      "url": "https://github.com/upsidelab/suvereo",
+      "source": "github.com",
+      "date": "2026-12-11"
     },
     {
       "type": "待核实线索",
-      "title": "Slop Sans: AI's favorite font, now available to humans",
+      "title": "Why Fields Medal Winner Peter Scholze Refuses to Use AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.mixfont.com/experiments/slop-sans",
-      "source": "www.mixfont.com",
-      "date": "2026-12-10"
+      "url": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029",
+      "source": "www.dw.com",
+      "date": "2026-12-11"
     },
     {
       "type": "待核实线索",
-      "title": "How to Become a Valuable Developer in the AI Era",
+      "title": "AI models collapse when trained on recursively generated data",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://arquivolivre.com.br/how-to-become-a-valuable-developer-in-the-ai-era-e8ff0b317d1d",
-      "source": "arquivolivre.com.br",
-      "date": "2026-12-10"
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "source": "www.nature.com",
+      "date": "2026-12-11"
     }
   ],
   "candidate_count": 12
