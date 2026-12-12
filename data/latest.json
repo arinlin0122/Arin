@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T12:10:20.733524+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:22:31.536330+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "ESLint Ends Paid Contributor Program as AI Upends Open Source Collaboration",
+      "title": "Cloudflare Hack Rumors",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://socket.dev/blog/eslint-ends-paid-contributor-program",
-      "source": "socket.dev",
-      "date": "2026-12-11"
+      "url": "https://www.techradar.com/pro/ai-has-many-scaremongers-and-naysayers-but-i-didnt-have-cryptobros-spreading-cloudflare-hack-rumors-on-my-bingo-card-for-2026",
+      "source": "www.techradar.com",
+      "date": "2026-12-12"
     },
     {
       "type": "待核实线索",
-      "title": "AI is about to bestow income inequality we've never seen before",
+      "title": "We couldn't find an AI playground with prompt forking, so we built our own",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "source": "www.theguardian.com",
-      "date": "2026-12-11"
+      "url": "https://getpleione.com/en",
+      "source": "getpleione.com",
+      "date": "2026-12-12"
     },
     {
       "type": "待核实线索",
-      "title": "Early career researcher responses to AI in math",
+      "title": "Show HN: XQc AI Academy – Swarming, bosses, tokens, resets, all of it",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://arxiv.org/abs/2610.40584",
-      "source": "arxiv.org",
-      "date": "2026-12-11"
+      "url": "https://xqc.academy",
+      "source": "xqc.academy",
+      "date": "2026-12-12"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Suvereo, a self-hosted framework for AI agents built on Django",
+      "title": "BedCan co-ops save AI from our tech overlords?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/upsidelab/suvereo",
-      "source": "github.com",
-      "date": "2026-12-11"
+      "url": "https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/",
+      "source": "www.opendemocracy.net",
+      "date": "2026-12-12"
     },
     {
       "type": "待核实线索",
-      "title": "Why Fields Medal Winner Peter Scholze Refuses to Use AI",
+      "title": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029",
-      "source": "www.dw.com",
-      "date": "2026-12-11"
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "www.wsj.com",
+      "date": "2026-12-12"
     },
     {
       "type": "待核实线索",
-      "title": "AI models collapse when trained on recursively generated data",
+      "title": "Formal verification explained through a double-booked cinema seat",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nature.com/articles/s41586-024-07566-y",
-      "source": "www.nature.com",
-      "date": "2026-12-11"
+      "url": "https://ironbee.ai/blog/one-seat-two-tickets",
+      "source": "ironbee.ai",
+      "date": "2026-12-12"
     }
   ],
   "candidate_count": 12
