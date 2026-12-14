@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T10:05:52.369489+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:53:06.510030+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+      "title": "We Pentested 11 Startups: Our Security Advice for the AI Era",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/ai-council-io/ai-council",
-      "source": "github.com",
-      "date": "2026-12-13"
+      "url": "https://paddysec.com/blog/ai-startup-security-pentest-lessons/",
+      "source": "paddysec.com",
+      "date": "2026-12-14"
     },
     {
       "type": "待核实线索",
-      "title": "I'm still faster than AI (I think)",
+      "title": "Show HN: I built an app to make parenting less overwhelming",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://j11g.com/im-still-faster-than-an-llm-i-think",
-      "source": "j11g.com",
-      "date": "2026-12-13"
+      "url": "https://houselightapp.online",
+      "source": "houselightapp.online",
+      "date": "2026-12-14"
     },
     {
       "type": "待核实线索",
-      "title": "Pro Cyclists Are Testing a 160-Gram Airbag Jersey",
+      "title": "The Sixth Address",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://velo.outsideonline.com/road/road-gear/castelli-160-gram-cycling-airbag-jersey/",
-      "source": "velo.outsideonline.com",
-      "date": "2026-12-13"
+      "url": "https://oasy.ai/blog/sixth-address",
+      "source": "oasy.ai",
+      "date": "2026-12-14"
     },
     {
       "type": "待核实线索",
-      "title": "An assessment of MiniMax M4's safety and alignment",
+      "title": "I created a free digital book about AI as a CS student",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment",
-      "source": "www.vals.ai",
-      "date": "2026-12-13"
+      "url": "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
+      "source": "drive.google.com",
+      "date": "2026-12-14"
     },
     {
       "type": "待核实线索",
-      "title": "What AI has taken from my students",
+      "title": "Frontier AI models stopped hacking to play Tetris",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
-      "source": "stanforddaily.com",
-      "date": "2026-12-13"
+      "url": "https://tracebit.com/blog/agents-play-games",
+      "source": "tracebit.com",
+      "date": "2026-12-14"
     },
     {
       "type": "待核实线索",
-      "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+      "title": "Perimeter Compute Raises $41M for AI Inference Hubs",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://snapshot.news/",
-      "source": "snapshot.news",
-      "date": "2026-12-13"
+      "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
+      "source": "ventureburn.com",
+      "date": "2026-12-14"
     }
   ],
   "candidate_count": 12
