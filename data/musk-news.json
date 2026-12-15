@@ -1,47 +1,117 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-14T14:06:45.358901+00:00",
-  "last_success_at": "2026-12-14T14:06:45.358901+00:00",
+  "attempted_at": "2026-12-15T13:56:45.488518+00:00",
+  "last_success_at": "2026-12-15T13:56:45.488518+00:00",
   "status": "ok",
   "sources": [
     {
       "topic": "Elon Musk",
       "url": "https://news.google.com/rss/search?q=%22Elon+Musk%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:06:45.358901+00:00"
+      "last_success_at": "2026-12-15T13:56:45.488518+00:00"
     },
     {
       "topic": "xAI",
       "url": "https://news.google.com/rss/search?q=%22xAI%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:06:45.358901+00:00"
+      "last_success_at": "2026-12-15T13:56:45.488518+00:00"
     },
     {
       "topic": "Tesla",
       "url": "https://news.google.com/rss/search?q=%22Tesla%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:06:45.358901+00:00"
+      "last_success_at": "2026-12-15T13:56:45.488518+00:00"
     },
     {
       "topic": "SpaceX",
       "url": "https://news.google.com/rss/search?q=%22SpaceX%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:06:45.358901+00:00"
+      "last_success_at": "2026-12-15T13:56:45.488518+00:00"
     },
     {
       "topic": "Neuralink",
       "url": "https://news.google.com/rss/search?q=%22Neuralink%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-14T14:06:45.358901+00:00"
+      "last_success_at": "2026-12-15T13:56:45.488518+00:00"
     }
   ],
   "items": [
+    {
+      "title": "Tesla's assisted driving system wins EU-wide approval - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5",
+      "source": "Reuters",
+      "topic": "Tesla",
+      "published_at": "2026-12-15T12:32:32+00:00"
+    },
+    {
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyaVUyTUxlSWMxaW9acFlEd2p6c2JjajFmMW1OVmx5cnZIMVFJdmpCS0NUWWMwNVNHaWJUWEhfSEp5MEQwRDBuVWJlWEFrVDdZVzNtNWV2UWNtMWx4dUkwa29Jb1hYUFYtcndKTF9qVdIBdEFVX3lxTE5MMHhobzVsRFpvWWJCU000VDdFelpmVWF6a3FERU5aMWkzSC1WbjlZcTJJREJfV2tZV2NZd2xER0JTVFk4R2VaaHZCd3FEcDVSZHNLUkYzc3BjdjJHVDJWeHFrZVpkOElyMFc4ZHU2Y2s3RU42?oc=5",
+      "source": "CNBC",
+      "topic": "Tesla",
+      "published_at": "2026-12-15T11:20:30+00:00"
+    },
+    {
+      "title": "EU countries approve Tesla-assisted driving across Europe - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFRpSFA3bFhmUDQ0eVBvY3B5UFpJT2JyN1VWc0hsUWExbVVvdTZvQWxkb1FvWnczWDVSckRkMlVMNmVNZHJhWEN3dHBIanc2S3JTYWFvRlFNeUF5V2h0OGd2cmtyMG9WbUEyT28tdVp1TktSdS13cW1FeGlwelJMN3VlN05uRDR6UGl5Si1TR0dlN091ZkZxbHljU1Q?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "Tesla",
+      "published_at": "2026-12-15T10:40:22+00:00"
+    },
     {
       "title": "USSF-491 Mission - SpaceX",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
       "source": "SpaceX",
       "topic": "SpaceX",
-      "published_at": "2026-12-14T12:39:03+00:00"
+      "published_at": "2026-12-15T09:54:02+00:00"
+    },
+    {
+      "title": "Looped Transformers for XAI Grok 1.8T Model - NextBigFuture.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmJHZWVGVnJSZmhiSl92ZF9YVTQ5YUQwbGk3QThtZEthRXhmOUZXZ3FPU2J0T05NN0VuUktCRV9MS09sOFIteWJSMWhyVktLRzRRaGlsd3hlbFhlZTQ5QUxweU1LZm1ONEJGM00wZXFjQnJIeWc3VmpCN3plVmNjZlFzQjJXdkFfNzBQaWY1UQ?oc=5",
+      "source": "NextBigFuture.com",
+      "topic": "xAI",
+      "published_at": "2026-12-14T23:35:04+00:00"
+    },
+    {
+      "title": "SpaceX’s next Starship flight will shut main engines down 1 second earlier - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk54c3YzMjRmQUpyTzAwN2VXeFBoUm1JTG5FTy1kVmlfRmg4dFBUTVVyajVsMURHT1g4VDhLbVpYNUZYNmRvX3dxREh4UUxLdFdmVVo5MWNKZkVGTlZwdDNsNW1RWXlraXBKenhVcWN3dlJvRkVfNkhHcVBEX05UejYyTVNkMUZjQU1GQlQwWGJKc1hsVkYyV3NFWm93Yk5YNDV2NU5Rck01VnF6WjJfdA?oc=5",
+      "source": "Ars Technica",
+      "topic": "SpaceX",
+      "published_at": "2026-12-14T21:28:02+00:00"
+    },
+    {
+      "title": "xAI's Unreleased 1.7T Model Already Beats Its 2.5T, 1.8T Next - BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXlWU1ptNGVacWZkZ2dBZER3bGNwdk1PdjktdDJMVlh6LVloZGhvTkdmVmFhblVNMW1JcDR4cE5hNWhGODRZeHIwbnFQNlhkZy1ySkV0dlYwMl8yNHBzOWx2SVdqMlRRRERCal9MU0dtWDRpbE1IS2lVOERGdWllVkU1Y0JiQTNaV2tYa2M4Z2I4dm1KQ1o2elBB?oc=5",
+      "source": "BASENOR",
+      "topic": "xAI",
+      "published_at": "2026-12-14T18:03:34+00:00"
+    },
+    {
+      "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know. - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LQ2l4NDY2czRlZTVSQ3BaNnRycGg0ZmFyd2JqZi15N3pscVFSVm1DZ2FwYmVkWmZ2NlhOQjF2S1ZQQm8xUmJkbFJrNU5SUkQ4eVctZFU4U09FdWRWYi1kSzhld1RPaE5TZ2RabWhQdHA1cFBKYTBR?oc=5",
+      "source": "CBS News",
+      "topic": "SpaceX",
+      "published_at": "2026-12-14T17:20:00+00:00"
+    },
+    {
+      "title": "Elon Musk says xAI’s unreleased 1.7T model beats its 2.5T model - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16RDBjSmsxM212NFBQTXVRVUs4amp2NUNiLVM2TllOemZfUUxabkV0LTNoaGhybnN1cXdZbjBoeWpUUGJfVktDQ0k3b0h6WWpGME03Y3hMNS1wQUhOZTdhS0hCQV9xMy1vNnc?oc=5",
+      "source": "Crypto Briefing",
+      "topic": "xAI",
+      "published_at": "2026-12-14T16:54:42+00:00"
+    },
+    {
+      "title": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection - InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NOVlCdmV0alZyVE84cFhBSUp6dHpXYkpsY1NjTndBUXVlTlRUaDJVQmpqaE9mTmQtUlRNUjVkUnNKVmkycklkSWl5dFdYeXJndU15ZmtKUnl3SXl1RXBoWGl0dVZoSF92TUhENDhuamVWamJMWlY0?oc=5",
+      "source": "InsideEVs",
+      "topic": "Tesla",
+      "published_at": "2026-12-14T10:20:00+00:00"
+    },
+    {
+      "title": "Why a Vietnamese AI researcher walked away from xAI and OpenAI - Báo VietNamNet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXlsWEZONFJ5bUUwdU5aTmowaVlqUUJISVdPcTM4QW1WMTVrRHFZMzk0Tmt4QjNoVEpHSWFvRjJ6Z3pHLUo5Y0FiNHQ3TTV2UURZTzl6ZTNnRi1BV2hwRjdKZ2pZdk52Q0VmM3hBV1gyM2g1UGZiYTFYR0o3NkVkMVZjLWlJd1o4WXFUNTJqZGwxcUNHcE1nYTk1aVN4VzZyXzlzT1hLQVotMVE?oc=5",
+      "source": "Báo VietNamNet",
+      "topic": "xAI",
+      "published_at": "2026-12-14T10:06:00+00:00"
     },
     {
       "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets - Spaceflight Now",
@@ -49,6 +119,13 @@
       "source": "Spaceflight Now",
       "topic": "SpaceX",
       "published_at": "2026-12-14T06:18:28+00:00"
+    },
+    {
+      "title": "SpaceX launches classified Space Force mission from California (video, photos) - Space",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREU3M1VzcXBkY28tR0VLM0xsUF84YlB2eGNVNGt6TE1obFA3MEl5QTczcnlyZmJtZnh5Y0lGRmlTWVg0M2tPd3VCUEhJZXhxeU1ZbUhJY0FSdGNGWDc3S0x6YjQ3RVM3bldZOVY2UHpMR3c3cVhwbVd4N3BlcXVZbE9WazVySkc4QVI0NUlucm5CTWRGcnJTbXA4b003S3BoSkpqQkhaRk1YdXkySjdZejZMRXA?oc=5",
+      "source": "Space",
+      "topic": "SpaceX",
+      "published_at": "2026-12-14T04:25:23+00:00"
     },
     {
       "title": "Xai Whitfield hits the basket vs. Belmont Bruins - ESPN",
@@ -65,6 +142,27 @@
       "published_at": "2026-12-13T19:41:15+00:00"
     },
     {
+      "title": "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX01GdUMzR185bnlBdm1hbjZaN0Fxc21ZVERCcmYwME80QWNCam05ajRIVGl4QVhieThYc2xXVUNxcDhQc1Z5NURpV0RKTjlBbm8xS2pNc1libC01OEpKU1hxZDZCUTFJMXhiRWFOUkYtMDlhSHQ5MHBMcGxvd05zUW5nLW5mbktJWXpNRy1mM2tET3BpUzlyb1JZcEJYRHNiZzVCYkhOM2diTjZB?oc=5",
+      "source": "The Motley Fool",
+      "topic": "SpaceX",
+      "published_at": "2026-12-13T14:25:02+00:00"
+    },
+    {
+      "title": "New XAI Gork - Blockworks",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTFvaU9YeVZaaFhXT1hoZGszQmYyV29COUZTRVhjalRjTHNobWVIZXA3MnhLWXlmS2o3dGJxbjFoZnpQRGtDX1dVOGI4dXRPVXZUcmlXcE5pQ1Npdk13aVdCdjlIUkc0SjJScmVrYUdRZG9tUzNfM1pZUGxRU3RUOGtiS3A3R2NYME5IUzN2VFBGVnNHaEN5Zg?oc=5",
+      "source": "Blockworks",
+      "topic": "xAI",
+      "published_at": "2026-12-13T05:13:52+00:00"
+    },
+    {
+      "title": "Tesla driver killed in head-on crash on Old Hickory Boulevard, Nashville police say - WSMV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeF9ibjQ1WkJiMWVjNUx1NTA4MzRLeXhXRTR3T3d4dFdvYmhXMzY1UHlIUVRwNzdOVUFmM0ZzdkpNX01sU3hQdl9fdTV1cmdCdWpnWm1vMUpDeE5HWXZ2blJsNXh4MlBXMjJ5a0hyZndCYVNibS1qeVJOOWVOQU9oZEZaYThtbXpkS3VZbXQzaGNjMkVHRHBVMjFDZ2FjSmJra090Sm84cER2eW5obnc?oc=5",
+      "source": "WSMV",
+      "topic": "Tesla",
+      "published_at": "2026-12-12T15:36:00+00:00"
+    },
+    {
       "title": "Why the SpaceX-Tesla merger fell apart - The Verge",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
       "source": "The Verge",
@@ -77,6 +175,13 @@
       "source": "24/7 Wall St.",
       "topic": "xAI",
       "published_at": "2026-12-12T12:32:00+00:00"
+    },
+    {
+      "title": "Dad, son killed in Tesla crash; federal lawsuit alleges defective door releases trapped them inside - WSB-TV",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ1F4VkprVV9IRzdzckw0cnh5cXNBaE5FZGFJZnFvRy1DeEc1NWFVYkN6amRXUDBOWFRDM1FiTGZGZUtwZmYxbGVQSU90LTE5V0VpNmNfVmRUeU0yRHFrVTV0S1JtZFR5TkEtakdCVDUtR2NJWjlENWZkLUNIODB3dlR5d05vNXI5Yy1HVVp2UlI0aUJOUUZzYTVaN2k0LTVGTWdybjZjblRLNXp3SUg5MFo2b0hoSndiaHY1VzdIZWpjYVJFOEhxM1dydGlfalMyRDhZUEpPWFJqME53cXkxTk5HUnJKTUVraGlr0gH_AUFVX3lxTFBxSU8wdzNxMER0SnJ5UEMyaGNVdXQ0V29naHQ0b2ktdllJWTJVaHlLVnA1WllORkNIOU5IbHg5b1c3SEU0MWc0eVVQY2xmX2RKd0RVU3lSWXdtZXhrWUpIdmhtLWZLUWMwTHMwTlZUSEpjRGE1ZUhsU0JmNU94MG5TS1FlbzhEbnNNZVhMdUdJanA2cVR6NGVEU21kLW1tcVhOSTJnOUdpZ3lLejAwVkNBQnZ0ajhDbnpnRV8xRnVxU1pMTWtLbGRqVV9Wb01faFZtMmE2Z2lQLS1nMGNLNWtVbGdzb3paR0V6enNWX3N3OEx1VWlfT1d6b0NicTEtaw?oc=5",
+      "source": "WSB-TV",
+      "topic": "Tesla",
+      "published_at": "2026-12-12T00:19:00+00:00"
     },
     {
       "title": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: “Perhaps the Fifth Is xAI” - TIKR.com",
@@ -100,6 +205,13 @@
       "published_at": "2026-12-11T19:01:13+00:00"
     },
     {
+      "title": "Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhM3Ixb2d1TGJQelk2TktWZldlQVpUcjVCVG1oTUdSLXA0dkY5Q3hKRFdNTzVtWU5haGt3RWZrZ2wxMDNjZnp1V1ZsR0RrYnY4Z181RVVKcl9nWWUtOHY1TGE5Y1Z1NXpObTI3NEMtOE8?oc=5",
+      "source": "Barron's",
+      "topic": "Tesla",
+      "published_at": "2026-12-11T18:27:00+00:00"
+    },
+    {
       "title": "Elon Musk's solution to data center noise? Building a wall taller than the Great Wall of China. - CBS News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3c1WGF3bzk1VzdETnpwbU1IT2dyZzVuV2NPSEZDM2o4cFVmTUtjdU9aeTRvaEpFUlVqRXhwSTJ2Q1FUZG5WeGVIdjZNM3BJaVRKTkNjZXU0RVVqUmN1NVVIbjdLZFd0dk5NaEdnMUY1eGJCREJkdGh1TEl0Xy1hM3NKNVNrTFdQ?oc=5",
       "source": "CBS News",
@@ -121,11 +233,18 @@
       "published_at": "2026-12-11T17:37:00+00:00"
     },
     {
-      "title": "SpaceX launches mysterious US spy satellite to orbit from California (video) - Space",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3paeEIzeFdPRFc0Q3F4Zm9kbE1pVWlhVzRsODlIaVNrYVVQa3U1WU5tS2xfMW9WWHB4TU9BMDNrSENQOThwMEg1cm1GU0JQRllvWVpWZWprUmVZUE9NY000Umh3b29JU01Ndzc3aktMMzZZTkk2SEJoYnYwM2xCbk40M1VHVXU3OXNuLVRJeS1EcXBJSlZVWUdjekF1bXJ5Q1dPdGVheGJ6b0pOSl8tcjl2MHp4Zw?oc=5",
-      "source": "Space",
-      "topic": "SpaceX",
-      "published_at": "2026-12-11T14:21:20+00:00"
+      "title": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3dZLVJYRnV6WDlKVlpKMXZOSTZoU05tb0d4SksxX0I0OU5OLVdMaFduMlA3V0ZzTHpEb1I5eV9VZ0JDY05qTzhnNDBocVpCaUwtSUdiNFo5ZWstcUx5Qk80cVlhQ3IxM2JKd0p0YWhpUm1JcDQ2Y0Nzd3JoRzI1RGxCNFo2Wjc2WmVrLTdhZHdqTk5XaUZtaVBn?oc=5",
+      "source": "The Guardian",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-11T17:36:00+00:00"
+    },
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space | AI (artificial intelligence) - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFJKZ2tLbk9xVEpTcDFieFp3cHJQM1JYTUFOWmdhSEo5aXpySi1Zd0t6S0xVTGwwY21OSkxGMDdmTEFrOEoyRE5DVTBnSHA4TzdUZWFTUzVhOXFYTmJxNjFpQUEzbDVOczZ1eUZpVGNQMXhVVi1Da1RGNVl3NzNKaVpPbl8tMHFhUmhoWkx3RC1MMUt4TElVNjFpX1hjVzFPemxV?oc=5",
+      "source": "The Guardian",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-11T16:07:00+00:00"
     },
     {
       "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise - WSJ",
@@ -133,6 +252,27 @@
       "source": "WSJ",
       "topic": "Elon Musk",
       "published_at": "2026-12-11T10:30:00+00:00"
+    },
+    {
+      "title": "Lewis Hamilton is F1’s leading moral voice. Elon Musk’s criticism won’t change that - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXU2YnkwYVpSYkFENDBhM19rYmthTE9iMVYydVhDNnZvN2ZNLWY5SFpiNk9Ub1RIelVjYXlyWTU3Q24xUW85a2djVTVEdTN6ZWttMm44NHIzQ0xlYkxLV1k2YnpsMHNUeUhFMGRfT2JVTmxab0lfXzFOVWo2T1FhMlVJNGhhTnU3bGt3R19YTnBSTEJjdmNjRThzOVBGS1hJ?oc=5",
+      "source": "The New York Times",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-11T10:00:12+00:00"
+    },
+    {
+      "title": "The Most Expensive Tesla Model Y Just Got Even More Expensive - InsideEVs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fa1RjNGlpV005eVJtREVpRU12aDYzYzh2azdHQ0F5aTd2enZOZHpqMkpFbFJ6anJlVmJVM3ROM29iMVY3QU1pT1dId3JDNDQ2NHhWYU15X0t0TEl3andkc1BXcWw1WmhEbEVGQ0s0S3VmaVU?oc=5",
+      "source": "InsideEVs",
+      "topic": "Tesla",
+      "published_at": "2026-12-11T09:38:00+00:00"
+    },
+    {
+      "title": "NROL-53 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5",
+      "source": "SpaceX",
+      "topic": "SpaceX",
+      "published_at": "2026-12-11T08:00:00+00:00"
     },
     {
       "title": "EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears - Reuters",
@@ -184,25 +324,11 @@
       "published_at": "2026-12-10T17:28:27+00:00"
     },
     {
-      "title": "Elon Musk's $17B Terafab is coming to Grimes County. Here’s what to know. - Houston Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdndMQWR4UkZFdVI1WjJneEJFUWRSZGRsNGxwb2pCUDBqNEx3bnZOcVBia0VRYXdKckRFTjcyRnZia3BqQUFoc2RTaUVoSW5KTXd6NWkxMmNCWTJLb2VVTkhuZ3dNRnFDMXJoZTdZUTZMcHRPUUhFb3pHYU5mc3JSY05ZX1c5dDE1NU9BTzQyYlhiUFlFb1JVaWhVaU1WOTFrZkhJbEdYTWVBWktBVDJ5RFNmZENRUWNyR3c?oc=5",
-      "source": "Houston Chronicle",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-10T12:10:34+00:00"
-    },
-    {
       "title": "Digest: UK Plans Strict Age Checks for Under-16 Social Media Ban; New York Times Sues xAI Over Grok - ExchangeWire",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc1UxR2JjZEs5dC1KUnNqVUM5VTFINGVKeS1CQ0ZZTEZnMTZPMWpDWlNNcTZqVTJnZy03NEhHLUZ1MHdRZUVsYV8tNzFLZXBSejBxSjBMSHVCWEI4Y1dKd1cyNVBFYXQ0Z1lleGNhQVY1a3J0cmJPM1Q0RWhTRzFnSHg3MjFod1hxNlJlUzJiczJrVksxUUt3bkJtbER4ci05S2c5amNfSUR0VDFfMHlrNm93Ukx3Y1ZqeElVRkdFV1VGTzJPRUtPOVdkWHByeDNfOV9DeG04Z1NDT2s?oc=5",
       "source": "ExchangeWire",
       "topic": "xAI",
       "published_at": "2026-12-10T09:06:22+00:00"
-    },
-    {
-      "title": "SpaceX says Arizona county approves supercomputer campus - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-      "source": "Reuters",
-      "topic": "SpaceX",
-      "published_at": "2026-12-10T07:46:00+00:00"
     },
     {
       "title": "Lewis Hamilton hits back after Elon Musk ‘hypocrite’ criticism: ‘I’ll keep speaking up’ - The Athletic - The New York Times",
@@ -219,18 +345,25 @@
       "published_at": "2026-12-10T02:03:43+00:00"
     },
     {
-      "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUczVUhLdUpCLXllanVUUlB5eDh5TWY4eERVUE05aUxsWGpvYUZDbjZfbENnb2swYlVPanhCYzF4OFZISDhFaTVyRFNKQlJKUDBvRmZuTGUtUVJSN0ZHQ0RZY1ZNaklWWVNldmZwTHFadXdTeTJDQjRuam1HT3B3MmpDWnBlWU8wVzZoX1Atdw?oc=5",
-      "source": "The Motley Fool",
-      "topic": "SpaceX",
-      "published_at": "2026-12-10T01:16:00+00:00"
-    },
-    {
       "title": "Inside Neuralink’s brain-controlled robot arm - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjFwa2V6SjJ4c1E3enMyNnZ6amtpZnByTGpmZFZQSmhPZkVyYmNhQjRwWEttVk9WNGFGM2FJN25SVkxnTF9qM3B2dTZTQTFqeFk0UXhRWldyZktfMV9TcGlNYjFCSnNuVTdRTGxXa3FjSXItOGF2eTRzMDRkQ0lQQ0RB?oc=5",
       "source": "The Robot Report",
       "topic": "Neuralink",
-      "published_at": "2026-12-10T00:00:46+00:00"
+      "published_at": "2026-12-10T01:27:51+00:00"
+    },
+    {
+      "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas - CBS Miami - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDF5dEtpT1FEM0w2VWN0UTkwTnA2UjRMUjdtMDZHbDFhbFg5U2dGYU5CRDlZemw1QjZjd3hMU2g0Y21lcFJsOHhjU0VYNlNNUXhUWm9CcmYwUVBTb3hPYnpRLTVjeERaVzd5blFqUlBRdU1peGlvZ1dvQnlqNzMybFRDajVuSGZUNGowdm1UWHhDWmVQbUlLTmNxX0ZoTXRuU0tVN3BtOXkxZzllODM1WTV6WQ?oc=5",
+      "source": "CBS News",
+      "topic": "Tesla",
+      "published_at": "2026-12-10T01:03:00+00:00"
+    },
+    {
+      "title": "LF-04 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42RVRjTE80OEd2d2hRVmlqUHFQdzEwdXpiZVc1SU1acTJ4WS1iLUZUNXNOVF9TTDF2SEk5dXZjU1RRVkttS3RIVmxFOVJDQQ?oc=5",
+      "source": "SpaceX",
+      "topic": "SpaceX",
+      "published_at": "2026-12-09T22:15:46+00:00"
     },
     {
       "title": "John Leguizamo Slams Elon Musk for 'The Odyssey' Casting Attacks - Variety",
@@ -254,11 +387,25 @@
       "published_at": "2026-12-09T19:25:19+00:00"
     },
     {
+      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos) - Space",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQWVYak5ocjdBWlA1emlmM3hJWWloNE9iSDFsTENCblJEcGVLZFBFd201am9wSFFacmNRRGdGWk9zeHpWRFdveHVyZE1EWU9WejdxSmxYTFN4T3hSZVpPdklkUTlNZVNOX0RXV05BaEVnQnR2WkxqeUpuU1NnODRNLWI1SjRjbzZ5MkhWalBHV2hrZGh2d0NwNkxOdkNfTHFQc3BISmh5WGdDZm1PREh3X2c3akhBY1F3MEtnUnRrczk2c21RNmEzYlUxUUVLbnFnNk1pMFkzZ0VSMklCeS1KRjJXRnZCZVB3OEZzNg?oc=5",
+      "source": "Space",
+      "topic": "SpaceX",
+      "published_at": "2026-12-09T19:00:00+00:00"
+    },
+    {
       "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab - Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5",
       "source": "Al Jazeera",
       "topic": "xAI",
       "published_at": "2026-12-09T18:16:19+00:00"
+    },
+    {
+      "title": "Tesla’s Self-Driving Cars Get in Multiple Crashes Immediately After Debuting in China - Futurism",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81Y3dMMmxJbFRRUnEtQXBaQVplOHk2TEwzd1FncTVxb3RGWDREelhmNmNQbnZ5dkdSTkg3MWNfbzBrZjdfVFFZaTNYc2x1SVdraXNYakpDODI2WXQ0T29qLUFWRUEteGRHcmNSdy1BUkRCb3RUODFRa3RpUXJGZw?oc=5",
+      "source": "Futurism",
+      "topic": "Tesla",
+      "published_at": "2026-12-09T18:05:23+00:00"
     },
     {
       "title": "New York Times sues Elon Musk’s xAI over alleged copyright infringement - Indian Television Dot Com",
@@ -268,25 +415,18 @@
       "published_at": "2026-12-09T16:17:53+00:00"
     },
     {
+      "title": "Germany expects EU agreement on Tesla assisted driving tech in coming days - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMklRR21BMlFmMDJ6bzh4eGNvNzhKczNIRWlxcl9HeERaTHFGUTFhWlpQM2NlcGF2VE1PMklnazNPVHg4SkZSNUhoeFRWZ3h1OFJTamJ1WkZBUDQ4eFhMQzVlNDI5eWcxc1dJRjRYTW9vSVMyVFF2WFJKaXhOc3VDWkZMU3RaNjRsS0prOFN4OXBEWmxfc2Z5d1Y2ZWFSYWZnNzNnNzFsWFJJNlBNR3A4cjBOaEx4cWloTXZnbmdMZ2dldw?oc=5",
+      "source": "Reuters",
+      "topic": "Tesla",
+      "published_at": "2026-12-09T15:09:19+00:00"
+    },
+    {
       "title": "Star Brain Surgeon Takes on Musk’s Neuralink With Andreessen Horowitz Money - The Information",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT25wbjVoNklXbm1XQTlXbEpJcEpBbnZGRl9NRTlsSWJ5alBmSVZSUG1KeXdIQldWUnFtdl9oODNILW13TDc1LUNnTl9iSVd4QlhwRVFyZmNGQWhpbHRQYjhqMWdkUnl2WUlmM29kbFUwSFQ4djdwbW9kUE9rNmYybTNldGN6T3pwQzFDVFhOZDAwcjFQQUJEVHRtdk1ZQldtSTBtVXV5RDZkdw?oc=5",
       "source": "The Information",
       "topic": "Neuralink",
       "published_at": "2026-12-09T14:04:00+00:00"
-    },
-    {
-      "title": "How to Control Privacy and Data Sharing Settings in xAI Grok - Online Tech Tips",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1p1T1QyN0JUWVp3VG5GWU1sNHkwZVBiR2c2NWNHVXVjaHF6ZXltSy1pQlFZRVVYMGtZMUdSa05LdmhuVEluUmVJNkl6MGgxM3Rqd0NfbU1LTGNCRzJIUkhCaFRuMDFDRGNYRkU0SVZNakRFX21VdjQwbTZzbzRaU09GYThXdzl2Y1Q1RGtPUXQ?oc=5",
-      "source": "Online Tech Tips",
-      "topic": "xAI",
-      "published_at": "2026-12-09T14:02:04+00:00"
-    },
-    {
-      "title": "CIA shares secret intelligence with OpenAI, Anthropic, Google, Meta and xAI - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0kxbU5aQ2RUS1FGclhEWUJ1aTkwNUNGQVRRLXhIOVFyVm1EMEVCOXJKM0s2T2gwWHFnY1lKTmZ1WWczTUE3OEg5dGdJR1QxMmRONVpORGJtcmpXcVV2TFJfRERSeV91cHFfanZVaDRuZk5UOEhUa3pkSml0TGpOaTdlcTRJSUNQVldpckJMT0NnRWRoZE5DMFZuY3FPRWtQMk9FRUhSQWpsMVU?oc=5",
-      "source": "Pasquale Pillitteri",
-      "topic": "xAI",
-      "published_at": "2026-12-09T13:28:29+00:00"
     },
     {
       "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth - Interesting Engineering",
@@ -296,165 +436,25 @@
       "published_at": "2026-12-09T11:47:00+00:00"
     },
     {
-      "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWYwdW9DQUVpUC1Ydi1aQ18wc0k4WXF0a0Q3U0RrZ01QemZqNDJPM2VwVGJxbHJSLXo0VWJWbjJZa1duSzBUVTNxajRDUm5kcG92Q2NvWnU2RWJpQ1lJUnpHYVZNX09GelJyQVJhVXZ2aUk3Q1RfdjhGMkhuSVAxWTVQMEQxS1BzLXhtWmdFVmhDTXFnMEFjckIySjZWMmdYR3FCYU1HS0FJV2wwYTU1bXh4bTZqVGFOX0JDakJhOFBKZjNScU9ULXZxeXA1WGR1QVJyV3N6Z0pQMW5zamxnNlJWLXRJRHZ5MHc?oc=5",
-      "source": "TradingView",
-      "topic": "Neuralink",
-      "published_at": "2026-12-09T10:35:32+00:00"
-    },
-    {
-      "title": "Lewis Hamilton responds after Elon Musk calls him a 'hypocrite': 'I’m going to keep speaking up' - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDJjWkpjNko5bnlrVlRxOWJNSmxjYjM3OEJxbnRFMFJNUzIxY280T2JUdDhxWlZBUXBXZjdPNWhUeUt2c2V5M1hCZTBoWHFJcWxwTkFsM3VRVTFZVmpHZGpVOTNSenZzVC1fZ2JhRGJYN2o5NWN6MVdvSHZQR2p6a01mN2Rya2NUcTcwQzZ4dDRweElxWU5xR29BN3JQYXktSmN2Qk9KOVNIOGFO?oc=5",
-      "source": "Los Angeles Times",
+      "title": "Elon Musk Has a New Slogan for His Vision of an Abundant Future - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSV9rdkl6ZDNDaDdzZm5xcFJMaG9FMUdmcUd5amxyQ040TFYyc2JnZDRQOG54akQ5aEo3YzBRZG4xQk1tS2o3bUdHT3YyMGxZZmpLYzBaajY4elMzdGRRMWVIWkM4eDJTSnBCSU5fcUROaXR2QlFtM2RBUW5TQU5JY0dPNGlCVjNKTTZ6Vzl6REUzTHhiUnd5RjhWSVNZX2M?oc=5",
+      "source": "Business Insider",
       "topic": "Elon Musk",
-      "published_at": "2026-12-09T00:32:00+00:00"
+      "published_at": "2026-12-09T11:20:00+00:00"
     },
     {
-      "title": "‘Where are they starving, bro?’: Elon Musk dismisses Lewis Hamilton's global hunger concerns as 'nonsense' - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZFMwZHNaMEdRRE1tMW9IMGRMWmRLN0xLXzJwdkI1QzJMQjNRaURjV1RwcHpsbHZCQWNmbzFVZF9KLUpUaGNOTUVzUUtLT2s1dTVNUWlxbmg3RUtQZTMwUFlFdFJqdmxzOUx0UWJaanBQVDNZQUFBdjZDWWIwVmNXTVdwY01VTXFSRXBwWEFfQQ?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Neuralink Shares How Its N1 Implant Gives Paralyzed Users Control of a Robotic Arm - BASENOR",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNFh2bE9wQ3NTdG9RQndpbDVaUmpLSDlRaGtUdklUTmlZTkZFMkpxdElwbzFiMjVaSGtSTDY3ejRucS1kRUd3UGpTb19idHY5RGthOHZXeDQ5NXVseXFGa1VVRzFGN09xSTZCQ1JaOHhhNjVtMmx4aldTZloxLXFjdG9rUWk4SXFqcTdQMUhjUUFUdkRZdmtzd29WVHR3eFYxdS1SWFp5OXlFSXloeS1UenM1d0g0eVN4?oc=5",
-      "source": "BASENOR",
+      "title": "Neuralink Patient Controls Robotic Arm With Thoughts, Feeds Himself for First Thanksgiving in Nine Years - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwanZ3WEE3X0VoRUZrX19DSXVsblkzVW1zZUY5YkxxU1FkOWlkNG1yZG9aYnJzOC1qakViUVFaQS0xSlJYeXotZkF6SmxmdmpEM3EwS0p1emY1T1dmbHlEejc1amMybFBRblpkSnJWVVRLMURyVkE?oc=5",
+      "source": "BigGo Finance",
       "topic": "Neuralink",
-      "published_at": "2026-12-08T23:05:17+00:00"
+      "published_at": "2026-12-09T10:55:00+00:00"
     },
     {
-      "title": "Robotic Arm Embodiment to Restore Physical Autonomy - Neuralink",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WMksxSFhiQkRRWldxSlBjdkZDLVdDWDl4cERwWnRWZmtZbS05cDA1WHJHZ19WYXJGSzV6MVNKM3RlODN1X0taODZERVZzMWpkZHFLSE1YX2YtU1Ata2NCLUJTSQ?oc=5",
-      "source": "Neuralink",
+      "title": "Neuralink Patient Uses His Mind to Control Robotic Arm, Feed Himself and Pick Up Dropped Objects - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOW9kZjFiSTNUc0NJWlYwbjlueEQ5ZkR2Z0ZpMHNWcXVyakl4MGR5VFFCWnhLd1I5T3hqQnUxVjJwUER4eHY5U3ZMd1FwaFhqWkR0VUZwVTNEcTNWTGVYYVdSLUpXRXRRTlo4dUNNNGRiWlZsR2NVRm9YcERMRG1WSHhUSkxpZTVOM2hqTXJITWpibGI2bi1jRWtjZ3FGb1ZfVjhxNDVCakZURmgyQ1NNeWg2dmxrbmNRNU9HSjZFdDBjYkhtOGtzZDhScGhxa1ZCRUJpT21CR2ZTU1QxVmllbklB?oc=5",
+      "source": "Benzinga",
       "topic": "Neuralink",
-      "published_at": "2026-12-08T22:46:43+00:00"
-    },
-    {
-      "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZTlpZldidUpBeDZmZmVYTHppUzY2UjN6TmV3eXlJaWJuRkFRRTVMOEItUEZZWDlfaGFxRjZHSFFtdVVOcXJzcFU1ZjhveHR3RGNKVE9pUVA4bkYtbDU4Zmx5RVRlQS1tR2hCNHhieTA3R0NCaTdMcjNwUQ?oc=5",
-      "source": "Barron's",
-      "topic": "Tesla",
-      "published_at": "2026-12-08T21:10:00+00:00"
-    },
-    {
-      "title": "Why Tesla was so hard to value in the SpaceX merger talks - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTRvOHNzQUp6SzJUMk1VdkVtR1dTSkNoNjM1V2cwNm1UVWEtelBvVFdObHJ2ejlWU0Y2QWtzZThmRU1EUWU1Q0xGVFJhZ2FGa1p0RFN5R1NZZWJIdHoyWXhXOEpieE8zV1JZaDNscjFienFRRFNSN0YtUlZ1QkE4V0RPZzM0UkRieHhUYXNXVjYtZXd1R1EyYmpGanktQUVNeUVrSzE4cmttZlB2SjVEZkh2enI5a0JI?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "Tesla",
-      "published_at": "2026-12-08T19:58:19+00:00"
-    },
-    {
-      "title": "Lewis Hamilton after Elon Musk 'hypocrite' comments: I'll keep 'speaking up' - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1icHVEamRLV3VRMnFDWkhfbUFrX2ZwckZUdUk1N09NM0UtcEc1X3NRc0Q5Xy1zcjlaUkZaYjk5eGhtR3BsdDc5SVhDZ280bnBnaTFSU1U2ZGR1WU5teWoyemtJSzhVN2htTzl6WlRXYjZfVXhtakw1X1BnYw?oc=5",
-      "source": "ESPN",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-08T18:24:00+00:00"
-    },
-    {
-      "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlhnaEVTU0k0UHBHSTRybHJlazRJMm5IXzRLbEJJMUNsdW9SQXg3aUZlaEFiU3FPbDBIT3Q2bmJZNzE2NzhkVTFLRm9mOU8wZkV1S1NrWk1LSWpEZ0FKbXl2MnNXc3psUGV4eWQyWmNkU3NDcThILWhVLTlSLUFqN1VzTy1ZSDliWERsWW5oLWljRTg4LWp0WnFlMFV0eFdSUjlxcy1jR2Q1RFNuNzUwR3I2d1JTd0JhWFp4ZGhfaDNfQ1k?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "Tesla",
-      "published_at": "2026-12-08T14:43:14+00:00"
-    },
-    {
-      "title": "Prediction: This Is How SpaceX Stock Will Do in 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUpfMGZ1aHQwZkhiQWV6OFZobG9iV3p0elJ0R1YyZWJ1NS01VERYVFc1UklqMGZpQm45dEFUWG1SVXRQaFRjaDlmSkZDZWdTYVRQTmV3NWk4dXBtdzI3dW5oUUZDa2N2cXZCX1JZNkh6cTcyc3NRNTdRWGdIMG5qdkJDNHM3UTV4SEtwbFpScEVSQ1BLaHJlYg?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "SpaceX",
-      "published_at": "2026-12-08T13:24:01+00:00"
-    },
-    {
-      "title": "Residents sue xAI over data center - Modern Ghana",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkWWM0aENyTTRGUEFheHdMaHJTSkljNlBoNzNYcVBta19xYkIzRHJLSkhlQkl4VGl2MmRLSlZQb0NuTnRUcmJSckFtclFDRTk1ZF9ncWVmSjdhdVJOVDdj0gFcQVVfeXFMTTB3Q3ExbVU1YWRpU2wtRlJXUGNROVJISE5xRlFVMGFWNjBNVjlQaDI1eDVDZjQ3TDk1d3Y3YS1uUGVPU1hYS2IydVFaQjZMdHE4MzQ1M2wzbjZGWHk?oc=5",
-      "source": "Modern Ghana",
-      "topic": "xAI",
-      "published_at": "2026-12-08T13:00:00+00:00"
-    },
-    {
-      "title": "‘It’s like a hellscape’: Residents sue xAI over data center - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5",
-      "source": "CNN",
-      "topic": "xAI",
-      "published_at": "2026-12-08T11:00:00+00:00"
-    },
-    {
-      "title": "Man Controls Robot Arm With Neuralink Brain Implant, Elon Musk Reacts - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb2dIYmVKaG51Wk9qWUJCSkFXaEV0WTBsODFkYjNTNVdmc25ncExMYXJpY0RRUHgxUWMzNzhrMW5taHpsOUltOXhybVIySElCSFBNeFFDdUo4UzJFWlBZR0RmaUMxS2ozUnZlZWZMcGszUFNVTGtfaUEwM1Vlc3FhUUp5OGNDeTBRaXFMcmxTUk9XRFlxYVJsc25xRE1DQU53S2dOSmw3QjRvTFI3NUHSAbYBQVVfeXFMTkt4N215aWV2bk9fZVZuRTM5ampQc0dWZmRkZEQ4WHNpa2RQYXE2SGxPa3JiclN1bTk4TkVHU3BkY3pUNG91SVJwOXBzak4xVDZGd2JwMUM0VEtxODItM0M1Ymh4bU5lNlUyaFg5em1nZ3RUTVpPelRUaXB0N1dTV0paUGNjT2ZNRTVrZTBmR0VmQzk0SEE3NUtlNnc3NXJUQ3dNa1oyX1FZNDNwck5DYXpjSHB4Z0E?oc=5",
-      "source": "NDTV",
-      "topic": "Neuralink",
-      "published_at": "2026-12-08T10:04:14+00:00"
-    },
-    {
-      "title": "Tesla faces pressure to prove Cybercab, Optimus plans after SpaceX deal collapse - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamxSdTdOWE1JMERGOHJXUUwwTTZXYWtUVmJFeXJiVkVUNGJydm04a2xiM1A3dHdKaUhhRnY1di1YdHBXM0xfWEsxeVd3dU5QQm1abXJtQ2VTWlFFaWdPRTI5NVVkdWM1c2hKT1p4M1hTdG45Zksta2ZORmFWcEx4eXRMZU1NNGl1VkR5SWVkV1hfR1c4OGxxVW1MZmFncWduY29BZ0FZZjFIbGdUcTJ4Vm95UVpGbGhuWGVfNGVya2xsRGE0dDZBUzNLbmg?oc=5",
-      "source": "Reuters",
-      "topic": "Tesla",
-      "published_at": "2026-12-08T08:08:33+00:00"
-    },
-    {
-      "title": "New York Times sues Elon Musk’s AI company for copyright infringement | SpaceX - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5",
-      "source": "The Guardian",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-08T06:53:00+00:00"
-    },
-    {
-      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
-      "source": "The New York Times",
-      "topic": "SpaceX",
-      "published_at": "2026-12-08T06:32:20+00:00"
-    },
-    {
-      "title": "EXCLUSIVE: Test results reveal trace chemical residue at xAI data center spill site in Southaven - Action News 5",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2xZNnBPeHNnY0tHTy1pcE9WZV9VOVpQSlhmQkQzUTRlTDBnWjFZMmlQdHRhWWZjTFc5YUdnSXhvenlQbHhVTklCcTNmdi1DdmZoMTNqc2RjQ2U2ZWZBZzd4c1ktTnFYNHAzd19rdHhXZGl0ZVNtc0JUQ0N3eExWQ2NKXzRFb3NRVlQ1b1VTUlVBcFpWZmMwLWVNY3ZZSldnREJDS0pQWHUybXd5OU1sUEp6bDVINHVmMDI3aGJRZ2JVUUJjRm1OZ9IB3AFBVV95cUxPanJhM0Fna28tU0tuSkEzOXZaOTJEU1BMYkFrWk80eUdCQTFGc1hpS3p2dm00bUlnUXFZbVBkbkJ6UnRqSGhndTdITTJGX1k2UkhVVGk2enRZbXAwUEpWUEREVFZweGN0YzRmdTdmZ3pCVmpTdS10bU92SzF5OWRWSlJfN05QTlFwUlJNamVvaWt2b0pkUzNsNnNiQTlsZUhaSnBfUTV5OTRGSUE1b0NjZ2lmVEdSenFIWFowV01CaVdkUFh4bzkzUFBxc1FqLXJzZ2wyNmpBZXVMZjhF?oc=5",
-      "source": "Action News 5",
-      "topic": "xAI",
-      "published_at": "2026-12-08T00:49:00+00:00"
-    },
-    {
-      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV29SNVZEOFZhYmJRM1d2N2JSTWdRQ2tOQVNhY2JfbVplbGZvM0lfQTlqTFRXZS1PQVFLM1g2UnFabVZEQjd6VVpSZmdDaWEyb1VUajVwQjh6V2YySU1hWHRBcVYxQnAyOEhTZHhlY2J0QW42TFpGN2NVNDNQRENOVGR1cWhpMmp0cTJpM3o2Z3JpYlY1Vm1rUHEycXdwd0oxTmxRdi1FVdIBrAFBVV95cUxNbmItOFpGd3ctVjRINnc3LVdhOTB2ckQ2SlJqMFd4dnVsX0l3Qi1IWUxqQ0xReGF2Q0xJUG1NblViSExIWUVrbGEwX3lQWDlTMFpaYzBVMUhFWi1qY21Ddmo2RzdCNTBWcm1RWmlvWjJUVHhsSkRuTzJZazZQbUFRc01OUVUxSG02bkJKN01pVUNyb0EwT0NsYkhVTW1XbGxHem5DUTY1c3lKa1pP?oc=5",
-      "source": "CNBC",
-      "topic": "Tesla",
-      "published_at": "2026-12-07T23:33:35+00:00"
-    },
-    {
-      "title": "Tesla and SpaceX end talks over merger that would’ve resulted in largest deal ever - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUstOHQtRXdLZDdMOVRvS3NpRVN5aWYzQ05wd0FjZEdzeTlFSkRDREIxQU0tTlpBWnpQLXFhb3RKMG5FSVZOa3dyMS1HQzZBZTNaMUlfTndUcWlaUEtnZTExdW8wREFPN3o2V3NLQ3o1Y2Z0Z3RldUpPalNxMTMzdy1wRUJfSWc0Y2ZUQjVMUDQ3VmpiUVc0Tjd5TlpFcEYyd0J4bTFMbw?oc=5",
-      "source": "NBC News",
-      "topic": "Tesla",
-      "published_at": "2026-12-07T23:33:13+00:00"
-    },
-    {
-      "title": "Why Tesla and SpaceX called off merger talks - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUZTWHpBTmtMYWdVMkthNDZsOG1PRVEwTFYyb05NOTBIZnhfN1hqemRLdUI1OTRVNDNhbVA1S3RXNmI2MWJXUVhNTmJ5bnBTUldxUUVBd1daUWVnaHppcEZwS1ZEZ2c4Yk1WdlJXUE9HTjFpLV9xRXBSNTh4VFI1U2h0VVNLVVViM0FRUw?oc=5",
-      "source": "Los Angeles Times",
-      "topic": "Tesla",
-      "published_at": "2026-12-07T22:30:00+00:00"
-    },
-    {
-      "title": "FDA Approves Pivotal Clinical Trial for Neuralink’s Brain-Computer Interface - SingularityHub",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkpNWjFqZFZvMzdpUVpyUWZtUFdOeGJwQlJES1RoaEN0Uk5tSG9sbWp2NHM4UDFEemFtX3I1Mks5cUdYNEpPTDgwUXlzcDEydFlFckdJc0JhdlI0ak12SFpZcFpvUkJVUjExR093ektxdWRKazZVRDVjZm1fa21GTGJWel9kZ3hfR2tKb04zejdTSldaMHRuTkgxTUNGY1F1MS1lMjNYZjhMUU02MWgwc0plRUc?oc=5",
-      "source": "SingularityHub",
-      "topic": "Neuralink",
-      "published_at": "2026-12-07T22:28:29+00:00"
-    },
-    {
-      "title": "Exclusive | Congressional Democrats Ramp Up Scrutiny of Elon Musk and Data Centers - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjh6SUxMS2hMUkJFWmdQb3ZtdVBLeW8wa1NITnNZYk11WFhqTWo3ak5NWkc5dDBic05YOUN1cU1GYXl4VFUxVlBFajQ0VDdsdUxoQ3hubUlBczlvQ01NTGRyc2xURlZfdDdTR0w5OXlvaFlQQnJpLVpWcVV0c1NYVmpyTHpoYUxKNERTLVZWVWxYeC1XeVlMV3lKeUl6b0RzRW1pTTZudWd5UmNlOXZzQzM2bU9Ddw?oc=5",
-      "source": "WSJ",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-07T19:48:00+00:00"
-    },
-    {
-      "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42aUU0R0NYWmhIN0UyOXB4cWxIaUY0dGxGV1E4TmRGcW12dENGRjE0T2FzZjN4eFFPd252d2xDTkRyRlBseV9jaHEtNW1vVVdDaWxlTU1nekJxaEhFMGhvdldSS2ZpQWNFZFZBdktHNC1UeVhyMTV6SmtHRjdzRU3SAYQBQVVfeXFMTjl3engtQnFuZGc5dzNNRjdsOC1rX0tuSnBnS1YxM2o0bm14dm03dE5reUdneDJxRWlZTnNEUDBGX1FPaWViN0cwTW1BalRiVzFoa0xWRG1zbDV6VVp0dkpEd2N1bm9rWEItakVlb2RnSk1XaTlJYXJYcVBuY0RrMTlMWGpr?oc=5",
-      "source": "CNBC",
-      "topic": "Tesla",
-      "published_at": "2026-12-07T18:18:25+00:00"
+      "published_at": "2026-12-09T10:35:37+00:00"
     }
   ]
 }
