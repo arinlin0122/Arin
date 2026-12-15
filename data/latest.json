@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:53:06.510030+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T16:53:32.533533+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "We Pentested 11 Startups: Our Security Advice for the AI Era",
+      "title": "Postgres timestamp precision in .NET: from bug to AI guardrail",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://paddysec.com/blog/ai-startup-security-pentest-lessons/",
-      "source": "paddysec.com",
-      "date": "2026-12-14"
+      "url": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
+      "source": "www.jereme.net",
+      "date": "2026-12-15"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: I built an app to make parenting less overwhelming",
+      "title": "Samsung has demonstrated its first integrated Co-Packaged Optics optical engine",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://houselightapp.online",
-      "source": "houselightapp.online",
-      "date": "2026-12-14"
+      "url": "https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/",
+      "source": "www.sammobile.com",
+      "date": "2026-12-15"
     },
     {
       "type": "待核实线索",
-      "title": "The Sixth Address",
+      "title": "Do Doomers Yearn for Mass Casualty Events?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://oasy.ai/blog/sixth-address",
-      "source": "oasy.ai",
-      "date": "2026-12-14"
+      "url": "https://www.verysane.ai/p/do-doomers-yearn-for-mass-casualty-events",
+      "source": "www.verysane.ai",
+      "date": "2026-12-15"
     },
     {
       "type": "待核实线索",
-      "title": "I created a free digital book about AI as a CS student",
+      "title": "AI-written diatribes against AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
-      "source": "drive.google.com",
-      "date": "2026-12-14"
+      "url": "https://albert.cx/20261215-ai-diatribes-against-ai",
+      "source": "albert.cx",
+      "date": "2026-12-15"
     },
     {
       "type": "待核实线索",
-      "title": "Frontier AI models stopped hacking to play Tetris",
+      "title": "Is Your AI Employee Struggling? Try Saying 'I Love You'",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://tracebit.com/blog/agents-play-games",
-      "source": "tracebit.com",
-      "date": "2026-12-14"
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "www.wired.com",
+      "date": "2026-12-15"
     },
     {
       "type": "待核实线索",
-      "title": "Perimeter Compute Raises $41M for AI Inference Hubs",
+      "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://ventureburn.com/perimeter-compute-raises-41m-ai-inference/",
-      "source": "ventureburn.com",
-      "date": "2026-12-14"
+      "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+      "source": "www.dailymail.com",
+      "date": "2026-12-15"
     }
   ],
   "candidate_count": 12
