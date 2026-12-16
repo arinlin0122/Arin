@@ -1,67 +1,67 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T16:53:32.533533+00:00",
+  "generated_at": "2026-12-16T10:14:14.276701+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Postgres timestamp precision in .NET: from bug to AI guardrail",
+      "title": "Lyngvi AI Sandbox 2.0.0-pre.3",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
-      "source": "www.jereme.net",
-      "date": "2026-12-15"
+      "url": "https://lyngvi.skaperiet.no/#changelog",
+      "source": "lyngvi.skaperiet.no",
+      "date": "2026-12-16"
     },
     {
       "type": "待核实线索",
-      "title": "Samsung has demonstrated its first integrated Co-Packaged Optics optical engine",
+      "title": "The Everyday Challenges of Verifying AI Content in Newsrooms",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/",
-      "source": "www.sammobile.com",
-      "date": "2026-12-15"
+      "url": "https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/",
+      "source": "cacm.acm.org",
+      "date": "2026-12-16"
     },
     {
       "type": "待核实线索",
-      "title": "Do Doomers Yearn for Mass Casualty Events?",
+      "title": "The Bagel Theory the Core Insight Everything Is Bagels",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.verysane.ai/p/do-doomers-yearn-for-mass-casualty-events",
-      "source": "www.verysane.ai",
-      "date": "2026-12-15"
+      "url": "https://ada.airsi.de/about/bagel-theory/",
+      "source": "ada.airsi.de",
+      "date": "2026-12-16"
     },
     {
       "type": "待核实线索",
-      "title": "AI-written diatribes against AI",
+      "title": "STMicroelectronics strikes multibillion AWS deal for datacenter laser chips",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://albert.cx/20261215-ai-diatribes-against-ai",
-      "source": "albert.cx",
-      "date": "2026-12-15"
+      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
+      "source": "www.reuters.com",
+      "date": "2026-12-16"
     },
     {
       "type": "待核实线索",
-      "title": "Is Your AI Employee Struggling? Try Saying 'I Love You'",
+      "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "source": "www.wired.com",
-      "date": "2026-12-15"
+      "url": "https://scalix.world/desktop",
+      "source": "scalix.world",
+      "date": "2026-12-16"
     },
     {
       "type": "待核实线索",
-      "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
+      "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
-      "source": "www.dailymail.com",
-      "date": "2026-12-15"
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "source": "www.helpnetsecurity.com",
+      "date": "2026-12-16"
     }
   ],
   "candidate_count": 12
