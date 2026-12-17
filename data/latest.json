@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:14:14.276701+00:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T03:22:07.262100+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Lyngvi AI Sandbox 2.0.0-pre.3",
+      "title": "AI free tier will be abused. Here's what we did about it",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://lyngvi.skaperiet.no/#changelog",
-      "source": "lyngvi.skaperiet.no",
-      "date": "2026-12-16"
+      "url": "https://trytex.ai/blog/free-credit-is-cash",
+      "source": "trytex.ai",
+      "date": "2026-12-17"
     },
     {
       "type": "待核实线索",
-      "title": "The Everyday Challenges of Verifying AI Content in Newsrooms",
+      "title": "AI Research Agent",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/",
-      "source": "cacm.acm.org",
-      "date": "2026-12-16"
+      "url": "https://delvemind.ai",
+      "source": "delvemind.ai",
+      "date": "2026-12-17"
     },
     {
       "type": "待核实线索",
-      "title": "The Bagel Theory the Core Insight Everything Is Bagels",
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://ada.airsi.de/about/bagel-theory/",
-      "source": "ada.airsi.de",
-      "date": "2026-12-16"
+      "url": "https://beyer.house.gov/uploadedfiles/safe_ai_act_outline.pdf",
+      "source": "beyer.house.gov",
+      "date": "2026-12-17"
     },
     {
       "type": "待核实线索",
-      "title": "STMicroelectronics strikes multibillion AWS deal for datacenter laser chips",
+      "title": "Cross-Functional AI BPR: The Day We Stopped Asking \"Are You Using AI?\"",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
-      "source": "www.reuters.com",
-      "date": "2026-12-16"
+      "url": "https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/",
+      "source": "aws.amazon.com",
+      "date": "2026-12-17"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
+      "title": "Researchers at a NeurIPS showed AI models struggle with biology",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://scalix.world/desktop",
-      "source": "scalix.world",
-      "date": "2026-12-16"
+      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
+      "source": "www.statnews.com",
+      "date": "2026-12-17"
     },
     {
       "type": "待核实线索",
-      "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
+      "title": "How my family is preparing for a global AI cyber attack",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-      "source": "www.helpnetsecurity.com",
-      "date": "2026-12-16"
+      "url": "https://titusblair.com/writing/ai-cyber-attack-family-plan/",
+      "source": "titusblair.com",
+      "date": "2026-12-17"
     }
   ],
   "candidate_count": 12
