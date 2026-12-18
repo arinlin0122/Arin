@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T03:22:07.262100+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:31:31.247668+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "AI free tier will be abused. Here's what we did about it",
+      "title": "Collaboration Beats Routing",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://trytex.ai/blog/free-credit-is-cash",
-      "source": "trytex.ai",
-      "date": "2026-12-17"
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "source": "www.perplexity.ai",
+      "date": "2026-12-18"
     },
     {
       "type": "待核实线索",
-      "title": "AI Research Agent",
+      "title": "Engineering for Autonomous Shipping",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://delvemind.ai",
-      "source": "delvemind.ai",
-      "date": "2026-12-17"
+      "url": "https://www.coderabbit.ai/blog/engineering-for-autonomous-shipping",
+      "source": "www.coderabbit.ai",
+      "date": "2026-12-18"
     },
     {
       "type": "待核实线索",
-      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://beyer.house.gov/uploadedfiles/safe_ai_act_outline.pdf",
-      "source": "beyer.house.gov",
-      "date": "2026-12-17"
+      "url": "https://playcateno.com/",
+      "source": "playcateno.com",
+      "date": "2026-12-18"
     },
     {
       "type": "待核实线索",
-      "title": "Cross-Functional AI BPR: The Day We Stopped Asking \"Are You Using AI?\"",
+      "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/",
-      "source": "aws.amazon.com",
-      "date": "2026-12-17"
+      "url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
+      "source": "geoseotest.com",
+      "date": "2026-12-18"
     },
     {
       "type": "待核实线索",
-      "title": "Researchers at a NeurIPS showed AI models struggle with biology",
+      "title": "OpenAI claims proof of Beal's conjecture, a $1M math prize",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
-      "source": "www.statnews.com",
-      "date": "2026-12-17"
+      "url": "https://f.aa.com.tr/en/science-technology/openai-says-ai-model-has-proved-decades-old-math-conjecture-carrying-1-million-prize/4162607",
+      "source": "f.aa.com.tr",
+      "date": "2026-12-18"
     },
     {
       "type": "待核实线索",
-      "title": "How my family is preparing for a global AI cyber attack",
+      "title": "Show HN: VibeDrop – show of your vibe coded app or tools",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://titusblair.com/writing/ai-cyber-attack-family-plan/",
-      "source": "titusblair.com",
-      "date": "2026-12-17"
+      "url": "https://vibedrop.01a.in/",
+      "source": "vibedrop.01a.in",
+      "date": "2026-12-18"
     }
   ],
   "candidate_count": 12
