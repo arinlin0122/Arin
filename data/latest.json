@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T02:31:31.247668+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T02:24:17.756830+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Collaboration Beats Routing",
+      "title": "Gamedev.js Weekly versus AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
-      "source": "www.perplexity.ai",
-      "date": "2026-12-18"
+      "url": "https://end3r.com/blog/gamedevjs-weekly-ai",
+      "source": "end3r.com",
+      "date": "2026-12-19"
     },
     {
       "type": "待核实线索",
-      "title": "Engineering for Autonomous Shipping",
+      "title": "Democrats' AI Plans",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.coderabbit.ai/blog/engineering-for-autonomous-shipping",
-      "source": "www.coderabbit.ai",
-      "date": "2026-12-18"
+      "url": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+      "source": "www.electoral-vote.com",
+      "date": "2026-12-19"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes",
+      "title": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://playcateno.com/",
-      "source": "playcateno.com",
-      "date": "2026-12-18"
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "arstechnica.com",
+      "date": "2026-12-19"
     },
     {
       "type": "待核实线索",
-      "title": "We audited 30 major websites for /llms.txt, robots.txt, and AI bot WAF blocks",
+      "title": "Expanding our safeguards on AI research",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://geoseotest.com/en/guides/ai-crawler-llms-txt-benchmark-2026",
-      "source": "geoseotest.com",
-      "date": "2026-12-18"
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "www.anthropic.com",
+      "date": "2026-12-19"
     },
     {
       "type": "待核实线索",
-      "title": "OpenAI claims proof of Beal's conjecture, a $1M math prize",
+      "title": "CoreWeave Is Propping Up the A.I. Boom. What If It Collapses?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://f.aa.com.tr/en/science-technology/openai-says-ai-model-has-proved-decades-old-math-conjecture-carrying-1-million-prize/4162607",
-      "source": "f.aa.com.tr",
-      "date": "2026-12-18"
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "source": "www.nytimes.com",
+      "date": "2026-12-19"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: VibeDrop – show of your vibe coded app or tools",
+      "title": "ChatGPT' s Skydive voice control is now on Windows",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://vibedrop.01a.in/",
-      "source": "vibedrop.01a.in",
-      "date": "2026-12-18"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "www.theverge.com",
+      "date": "2026-12-19"
     }
   ],
   "candidate_count": 12
