@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T02:24:17.756830+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T02:02:56.569116+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Gamedev.js Weekly versus AI",
+      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://end3r.com/blog/gamedevjs-weekly-ai",
-      "source": "end3r.com",
-      "date": "2026-12-19"
+      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "source": "www.scmp.com",
+      "date": "2026-12-20"
     },
     {
       "type": "待核实线索",
-      "title": "Democrats' AI Plans",
+      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
-      "source": "www.electoral-vote.com",
-      "date": "2026-12-19"
+      "url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
+      "source": "github.com",
+      "date": "2026-12-20"
     },
     {
       "type": "待核实线索",
-      "title": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI",
+      "title": "AI observability vs. evals: Why you need both (with real examples)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "arstechnica.com",
-      "date": "2026-12-19"
+      "url": "https://posthog.com/blog/ai-observability-vs-ai-evals",
+      "source": "posthog.com",
+      "date": "2026-12-20"
     },
     {
       "type": "待核实线索",
-      "title": "Expanding our safeguards on AI research",
+      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "www.anthropic.com",
-      "date": "2026-12-19"
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "source": "www.bbc.co.uk",
+      "date": "2026-12-20"
     },
     {
       "type": "待核实线索",
-      "title": "CoreWeave Is Propping Up the A.I. Boom. What If It Collapses?",
+      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "source": "www.nytimes.com",
-      "date": "2026-12-19"
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "source": "www.tomshardware.com",
+      "date": "2026-12-20"
     },
     {
       "type": "待核实线索",
-      "title": "ChatGPT' s Skydive voice control is now on Windows",
+      "title": "How live computer use works – OpenSkydive",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "www.theverge.com",
-      "date": "2026-12-19"
+      "url": "https://openskydive.ai/how-it-works/",
+      "source": "openskydive.ai",
+      "date": "2026-12-20"
     }
   ],
   "candidate_count": 12
