@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T02:02:56.569116+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T02:24:21.425448+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Alibaba's HappyWan model drives AI revenue past growth target",
+      "title": "Trying to Protect Your IP in the Age of AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-      "source": "www.scmp.com",
-      "date": "2026-12-20"
+      "url": "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai",
+      "source": "chessicahq.com",
+      "date": "2026-12-21"
     },
     {
       "type": "待核实线索",
-      "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
-      "source": "github.com",
-      "date": "2026-12-20"
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "source": "www.wsj.com",
+      "date": "2026-12-21"
     },
     {
       "type": "待核实线索",
-      "title": "AI observability vs. evals: Why you need both (with real examples)",
+      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://posthog.com/blog/ai-observability-vs-ai-evals",
-      "source": "posthog.com",
-      "date": "2026-12-20"
+      "url": "https://sillybench.com/",
+      "source": "sillybench.com",
+      "date": "2026-12-21"
     },
     {
       "type": "待核实线索",
-      "title": "His exam results sparked suspicions of AI cheating then he was found dead",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-      "source": "www.bbc.co.uk",
-      "date": "2026-12-20"
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "www.ey.com",
+      "date": "2026-12-21"
     },
     {
       "type": "待核实线索",
-      "title": "Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft",
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "source": "www.tomshardware.com",
-      "date": "2026-12-20"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "source": "www.bloomberg.com",
+      "date": "2026-12-21"
     },
     {
       "type": "待核实线索",
-      "title": "How live computer use works – OpenSkydive",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://openskydive.ai/how-it-works/",
-      "source": "openskydive.ai",
-      "date": "2026-12-20"
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "www.reuters.com",
+      "date": "2026-12-21"
     }
   ],
   "candidate_count": 12
