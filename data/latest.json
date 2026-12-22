@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T02:24:21.425448+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:59:48.474411+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Trying to Protect Your IP in the Age of AI",
+      "title": "AgentPad – A Free AI Coding Studio Designed for Your Mac",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://chessicahq.com/stories/trying-to-protect-your-ip-in-the-age-of-ai",
-      "source": "chessicahq.com",
-      "date": "2026-12-21"
+      "url": "https://loopware.com/agentpad/",
+      "source": "loopware.com",
+      "date": "2026-12-22"
     },
     {
       "type": "待核实线索",
-      "title": "He Built an AI Tool to Fix Networks. Hackers Turned It into a Weapon",
+      "title": "Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
-      "source": "www.wsj.com",
-      "date": "2026-12-21"
+      "url": "https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md",
+      "source": "github.com",
+      "date": "2026-12-22"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
+      "title": "Top10AI – A live 10-spot paid leaderboard for AI tools ($5 min)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://sillybench.com/",
-      "source": "sillybench.com",
-      "date": "2026-12-21"
+      "url": "https://top10ai-production.up.railway.app",
+      "source": "top10ai-production.up.railway.app",
+      "date": "2026-12-22"
     },
     {
       "type": "待核实线索",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "title": "Data Center Company CoreWeave Propping Up AI Boom. What If It Collapses?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "source": "www.ey.com",
-      "date": "2026-12-21"
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "source": "www.nytimes.com",
+      "date": "2026-12-22"
     },
     {
       "type": "待核实线索",
-      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "title": "Eliyan – Smashing the Walls That Limit AI [Optical Interconnect Chiplets and IP]",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-      "source": "www.bloomberg.com",
-      "date": "2026-12-21"
+      "url": "https://eliyan.com",
+      "source": "eliyan.com",
+      "date": "2026-12-22"
     },
     {
       "type": "待核实线索",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "title": "Show HN: A token Exchange Rate board for AI models",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "source": "www.reuters.com",
-      "date": "2026-12-21"
+      "url": "https://tokenrate.shiptiffin.app/",
+      "source": "tokenrate.shiptiffin.app",
+      "date": "2026-12-22"
     }
   ],
   "candidate_count": 12
