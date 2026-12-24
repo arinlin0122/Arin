@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T03:27:19.521351+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:31:45.814113+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "The bank emailed a code to make sure it's you. The AI typed it in",
+      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://recued.github.io/inbox-over-christmas/code.html",
-      "source": "recued.github.io",
-      "date": "2026-12-23"
+      "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+      "source": "models.bggpt.ai",
+      "date": "2026-12-24"
     },
     {
       "type": "待核实线索",
-      "title": "The bitter lesson is still upon us",
+      "title": "Time to start saying sorry to GPT",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "source": "plicara.ai",
-      "date": "2026-12-23"
+      "url": "https://twitter.com/Figure_robot/status/2135405145169047564",
+      "source": "twitter.com",
+      "date": "2026-12-24"
     },
     {
       "type": "待核实线索",
-      "title": "Bedtime Stories, Sermons and Other Things You Shouldn't Automate",
+      "title": "Cost-efficient inference for background agents with Flex and Spot",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
-      "source": "www.nytimes.com",
-      "date": "2026-12-23"
+      "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+      "source": "fireworks.ai",
+      "date": "2026-12-24"
     },
     {
       "type": "待核实线索",
-      "title": "CharAI: 2D character animation engine and AI agent skill",
+      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/riponcm/CharAI",
+      "url": "https://github.com/duelpointai/duelpoint-bench",
       "source": "github.com",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "type": "待核实线索",
-      "title": "AI didn't replace the craft. It gave us room to think",
+      "title": "Rox, Rat and Den: Rust verified by Rattle and its registry and package manager",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
-      "source": "dustingoodman.dev",
-      "date": "2026-12-23"
+      "url": "https://querygraph.ai/prove-the-code-you-already-have/",
+      "source": "querygraph.ai",
+      "date": "2026-12-24"
     },
     {
       "type": "待核实线索",
-      "title": "MCP in R: letting an AI assistant call your R functions with mcptools",
+      "title": "We Built the Saturn V",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools/",
-      "source": "datascienceplus.com",
-      "date": "2026-12-23"
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "source": "www.smithsonianmag.com",
+      "date": "2026-12-24"
     }
   ],
   "candidate_count": 12
