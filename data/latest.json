@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T03:31:45.814113+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T03:15:05.885984+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
+      "title": "Show HN: Read what AI said about a company you know",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
-      "source": "models.bggpt.ai",
-      "date": "2026-12-24"
+      "url": "https://app.broadcastwell.com/named",
+      "source": "app.broadcastwell.com",
+      "date": "2026-12-25"
     },
     {
       "type": "待核实线索",
-      "title": "Time to start saying sorry to GPT",
+      "title": "A photo transcription benchmark for AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://twitter.com/Figure_robot/status/2135405145169047564",
-      "source": "twitter.com",
-      "date": "2026-12-24"
+      "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+      "source": "sielen.me",
+      "date": "2026-12-25"
     },
     {
       "type": "待核实线索",
-      "title": "Cost-efficient inference for background agents with Flex and Spot",
+      "title": "Could environmental DNA help identify those who were at crime scenes?",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://fireworks.ai/blog/flex-spot-generally-available",
-      "source": "fireworks.ai",
-      "date": "2026-12-24"
+      "url": "https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes",
+      "source": "knowablemagazine.org",
+      "date": "2026-12-25"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+      "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/duelpointai/duelpoint-bench",
-      "source": "github.com",
-      "date": "2026-12-24"
+      "url": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+      "source": "essays.johnloeber.com",
+      "date": "2026-12-25"
     },
     {
       "type": "待核实线索",
-      "title": "Rox, Rat and Den: Rust verified by Rattle and its registry and package manager",
+      "title": "Somebody: Humans Replace AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://querygraph.ai/prove-the-code-you-already-have/",
-      "source": "querygraph.ai",
-      "date": "2026-12-24"
+      "url": "https://fake-ai.online/",
+      "source": "fake-ai.online",
+      "date": "2026-12-25"
     },
     {
       "type": "待核实线索",
-      "title": "We Built the Saturn V",
+      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "source": "www.smithsonianmag.com",
-      "date": "2026-12-24"
+      "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+      "source": "vectorwire.ai",
+      "date": "2026-12-25"
     }
   ],
   "candidate_count": 12
