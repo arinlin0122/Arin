@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T03:15:05.885984+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:11:45.567356+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Show HN: Read what AI said about a company you know",
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://app.broadcastwell.com/named",
-      "source": "app.broadcastwell.com",
-      "date": "2026-12-25"
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+      "source": "www.foxnews.com",
+      "date": "2026-12-26"
     },
     {
       "type": "待核实线索",
-      "title": "A photo transcription benchmark for AI",
+      "title": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
-      "source": "sielen.me",
-      "date": "2026-12-25"
+      "url": "https://aicrewroom.com",
+      "source": "aicrewroom.com",
+      "date": "2026-12-26"
     },
     {
       "type": "待核实线索",
-      "title": "Could environmental DNA help identify those who were at crime scenes?",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes",
-      "source": "knowablemagazine.org",
-      "date": "2026-12-25"
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "artificialanalysis.ai",
+      "date": "2026-12-26"
     },
     {
       "type": "待核实线索",
-      "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
-      "source": "essays.johnloeber.com",
-      "date": "2026-12-25"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "www.theverge.com",
+      "date": "2026-12-26"
     },
     {
       "type": "待核实线索",
-      "title": "Somebody: Humans Replace AI",
+      "title": "AI wrote our trading bot in a day. Making it safer took three months",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://fake-ai.online/",
-      "source": "fake-ai.online",
-      "date": "2026-12-25"
+      "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+      "source": "0dtebot.com",
+      "date": "2026-12-26"
     },
     {
       "type": "待核实线索",
-      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
-      "source": "vectorwire.ai",
-      "date": "2026-12-25"
+      "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+      "source": "judi.systems",
+      "date": "2026-12-26"
     }
   ],
   "candidate_count": 12
