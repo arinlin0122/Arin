@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T03:11:45.567356+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T02:41:27.972316+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "title": "Nvidia GPUs and foundation models are obsolete",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "source": "www.foxnews.com",
-      "date": "2026-12-26"
+      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "source": "momandpop.network",
+      "date": "2026-12-27"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
+      "title": "Keep your AI agent working until it's done",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://aicrewroom.com",
-      "source": "aicrewroom.com",
-      "date": "2026-12-26"
+      "url": "https://noteai.com/ai-agent-loop-prompt",
+      "source": "noteai.com",
+      "date": "2026-12-27"
     },
     {
       "type": "待核实线索",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "title": "NSA is working with AI companies to ward off spies",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "artificialanalysis.ai",
-      "date": "2026-12-26"
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+      "source": "www.nextgov.com",
+      "date": "2026-12-27"
     },
     {
       "type": "待核实线索",
-      "title": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+      "title": "How an AI and a medicinal chemist can work together",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "www.theverge.com",
-      "date": "2026-12-26"
+      "url": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+      "source": "medchemash.substack.com",
+      "date": "2026-12-27"
     },
     {
       "type": "待核实线索",
-      "title": "AI wrote our trading bot in a day. Making it safer took three months",
+      "title": "An open project that promises to arrest AIs. 13 open cases, none closed",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
-      "source": "0dtebot.com",
-      "date": "2026-12-26"
+      "url": "https://openpol-world.github.io/",
+      "source": "openpol-world.github.io",
+      "date": "2026-12-27"
     },
     {
       "type": "待核实线索",
-      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "title": "Security in the Age of AI – Communications of the ACM",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
-      "source": "judi.systems",
-      "date": "2026-12-26"
+      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+      "source": "cacm.acm.org",
+      "date": "2026-12-27"
     }
   ],
   "candidate_count": 12
