@@ -1,38 +1,38 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-26T21:50:23.928547+00:00",
-  "last_success_at": "2026-12-26T21:50:23.928547+00:00",
+  "attempted_at": "2026-12-27T05:46:22.318615+00:00",
+  "last_success_at": "2026-12-27T05:46:22.318615+00:00",
   "status": "ok",
   "sources": [
     {
       "topic": "Elon Musk",
       "url": "https://news.google.com/rss/search?q=%22Elon+Musk%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-26T21:50:23.928547+00:00"
+      "last_success_at": "2026-12-27T05:46:22.318615+00:00"
     },
     {
       "topic": "xAI",
       "url": "https://news.google.com/rss/search?q=%22xAI%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-26T21:50:23.928547+00:00"
+      "last_success_at": "2026-12-27T05:46:22.318615+00:00"
     },
     {
       "topic": "Tesla",
       "url": "https://news.google.com/rss/search?q=%22Tesla%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-26T21:50:23.928547+00:00"
+      "last_success_at": "2026-12-27T05:46:22.318615+00:00"
     },
     {
       "topic": "SpaceX",
       "url": "https://news.google.com/rss/search?q=%22SpaceX%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-26T21:50:23.928547+00:00"
+      "last_success_at": "2026-12-27T05:46:22.318615+00:00"
     },
     {
       "topic": "Neuralink",
       "url": "https://news.google.com/rss/search?q=%22Neuralink%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-26T21:50:23.928547+00:00"
+      "last_success_at": "2026-12-27T05:46:22.318615+00:00"
     }
   ],
   "items": [
@@ -42,6 +42,13 @@
       "source": "Fortune",
       "topic": "Elon Musk",
       "published_at": "2026-12-26T14:28:00+00:00"
+    },
+    {
+      "title": "Elon Musk's xAI Rebrands As SpaceXAI, Drops New Logo As It Fully Merges Into SpaceX - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2FQMndjT043NXJpWTNUUFJaanNsQXNmSGg3cmUzbTVITDROQzBvRldCSjF0OWNQeTUweUJCNTdfRmRsdzNaalF6VWp2LWVfc0FCUWZWdzFHWTJyaUlHQVV0OG9UeHAzci0wb1VlRS00MWtIOUMzN01JcFFsMEUwU09FVkE3b3IwMG5BNUJ0MWtzZUhoSmwwcVpWTVhPVTBxSDdzM3dzMkt5SkhjLWE4S1RnNVpIajg?oc=5",
+      "source": "Stocktwits",
+      "topic": "xAI",
+      "published_at": "2026-12-25T18:10:18+00:00"
     },
     {
       "title": "Neuralink implants first patient in pivotal ALS brain-computer interface trial - CEO Economy",
@@ -72,11 +79,11 @@
       "published_at": "2026-12-24T19:58:41+00:00"
     },
     {
-      "title": "SourceX Recruits xAI and Turing Veterans for 2027 Push to Pay Businesses $1B+ a Year for AI Data - Battle Creek Enquirer",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRzNZRHVGRTA3WWw3d3lYdUJGQ2d2dFMtU3lIbTE5Zzh3X0o1Mk9jVFdha3NTYy04Y0VudW9fYlNJdV90OE9MYXZmR1J2bWFKcjRCNFhEODVEQkV0c0lLMmJ3SmdHWWtuT2F5MEN2U3Y0cGhpVlcwQ1ZyRW5kcVZ1cXhWT2UzWm5aMjJrX2psNXJMbmY0TXNGZzM4b1BpXzFsbGhILWdfSHJQT2tTVVQ2UXRTSFBOcUFHeGhqUEhtMFJQdVg5cldkSy04TzJxM0c5YlNOUENfVXdTQ0JXQ19DXzZob0pKUU05M0E1VkxWYw?oc=5",
-      "source": "Battle Creek Enquirer",
+      "title": "SourceX Recruits xAI and Turing Veterans for 2027 Push to Pay Businesses $1B+ a Year for AI Data - MetroWest Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTlpWQmZNN2diTkhRc080QU93MFM1WjZScEpSdU5QQ0NkZXFOQnBBWEgzcHVFaTlNbDgtTlptdWNjcURKME9FT3pidm1OV2FobzJNcVJBaUVqNUlWNHpHNkdQd3NJT014WW5sUDAxUUV5RVdMXzZaS1Bqd2ZKczdqVEhvVG9GRVlSS1hOQ2xJeW11bndIY09TcVhlTmVyQk5Bd1pXWk11VlhtbWxyNHoxNHEzZnhETnFUR3F0dUdGY3dkeUdDSlhyWUlxWTBEaHNtMng1ZEdIQ1ZlVkRxSEw0UEc2MHI5M0tfUWRDQTh3?oc=5",
+      "source": "MetroWest Daily News",
       "topic": "xAI",
-      "published_at": "2026-12-24T16:44:09+00:00"
+      "published_at": "2026-12-24T16:32:08+00:00"
     },
     {
       "title": "Neuralink ALS Trial: Who Can Join and How It Works - Tesla North",
@@ -205,6 +212,13 @@
       "published_at": "2026-12-23T18:31:04+00:00"
     },
     {
+      "title": "Tesla delivers first Cybercab to private customer amid US scrutiny - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
+      "source": "Reuters",
+      "topic": "Tesla",
+      "published_at": "2026-12-23T18:11:14+00:00"
+    },
+    {
       "title": "Elon Musk Nears Trillionaire Status After SpaceX’s Starship Catch - Forbes",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBqMkEtUEpaS0F0b2FNRWgxMm9GeGJVOFgzUnlObjJ6UmVTbEM0TmxYZjl6a0p5Qi1rdmx6ZWtYUjBOZ1VkM05KTzB3bklITmotMm5zT3I4TTBNX3dYZkFUNGhDUzhRLVNjYjd1QWt2NkJiUmZRSVZmc2FGTG1TVjBvY1VKa1VIZW0wRUVIZFdZYVFqRGZXSUp3?oc=5",
       "source": "Forbes",
@@ -224,13 +238,6 @@
       "source": "Yahoo Tech",
       "topic": "Neuralink",
       "published_at": "2026-12-23T15:12:10+00:00"
-    },
-    {
-      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
-      "source": "Reuters",
-      "topic": "Tesla",
-      "published_at": "2026-12-23T14:29:54+00:00"
     },
     {
       "title": "a16z Funded Character.AI, xAI and Nudify Apps, TTP Report Says - AI Weekly",
@@ -429,6 +436,13 @@
       "published_at": "2026-12-21T22:46:06+00:00"
     },
     {
+      "title": "Elon Musk's SpaceX stock giveaway: How to claim shares - Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXV1Z21pazZkSUxSdEZXdV9KWDFHU1hoS0JHd3lIVUlTTXlvbVpoTGc3TmZyYkd5LTE1YXFIZFNqZHExRWk0RlNjbVMtdGxPOHJ2bDZIMmtDZHNzWXVxYXhaSFhtejNjcjU3ME9LUlZmMG1BQkRDNUtvdUFyVUxVUS10U1FBQ0tmakpHNWYzLS1yYXk2QWkzbTU5bG5zaXZsVGgxelpoSEtmbGdrYVg1WVlzMUxiaGd3YVY0Wg?oc=5",
+      "source": "Detroit Free Press",
+      "topic": "SpaceX",
+      "published_at": "2026-12-21T22:16:00+00:00"
+    },
+    {
       "title": "Elon Musk and SpaceX deposit shares in Trump Accounts - CNN",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5",
       "source": "CNN",
@@ -441,20 +455,6 @@
       "source": "The Guardian",
       "topic": "Elon Musk",
       "published_at": "2026-12-21T22:07:00+00:00"
-    },
-    {
-      "title": "SpaceX Stock Rises After Booster Catch. One Down, One to Go. - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNay1sVmtyaGxvbHFPNjY4OVhiNWlMMnZqc2FCeXVMX1pTMkFoNDRLZUhVcFNmMXdQQkFoUE9wNFBXRERuMjlOZFB4T3NEaDh1YkFFRVRFQ3poaC1VMjhIQ25sYll0cm1TNHlCZ1E4T2ZGREZBM1N2VGRDZ2docDVEdk1tTS0zRFM5?oc=5",
-      "source": "Barron's",
-      "topic": "SpaceX",
-      "published_at": "2026-12-21T21:47:00+00:00"
-    },
-    {
-      "title": "Musk, SpaceX begin distributing shares to millions of children in US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
-      "source": "Reuters",
-      "topic": "SpaceX",
-      "published_at": "2026-12-21T21:30:00+00:00"
     }
   ]
 }
