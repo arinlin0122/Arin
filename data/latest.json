@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T02:41:27.972316+00:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T03:00:03.018504+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Nvidia GPUs and foundation models are obsolete",
+      "title": "Voter Data, Meet Claude. Campaign Chat",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "source": "momandpop.network",
-      "date": "2026-12-27"
+      "url": "https://campaignchat.ai/",
+      "source": "campaignchat.ai",
+      "date": "2026-12-28"
     },
     {
       "type": "待核实线索",
-      "title": "Keep your AI agent working until it's done",
+      "title": "REST API for AI agents to delegate real-world tasks to human proxies",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://noteai.com/ai-agent-loop-prompt",
-      "source": "noteai.com",
-      "date": "2026-12-27"
+      "url": "https://proxysack.ai/for-developers",
+      "source": "proxysack.ai",
+      "date": "2026-12-28"
     },
     {
       "type": "待核实线索",
-      "title": "NSA is working with AI companies to ward off spies",
+      "title": "High-performance telemetry platform for app traffic (Go, Rust, ClickHouse)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
-      "source": "www.nextgov.com",
-      "date": "2026-12-27"
+      "url": "https://github.com/Aissamohammedi88/plateforme-observatoire2",
+      "source": "github.com",
+      "date": "2026-12-28"
     },
     {
       "type": "待核实线索",
-      "title": "How an AI and a medicinal chemist can work together",
+      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
-      "source": "medchemash.substack.com",
-      "date": "2026-12-27"
+      "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+      "source": "iai.tv",
+      "date": "2026-12-28"
     },
     {
       "type": "待核实线索",
-      "title": "An open project that promises to arrest AIs. 13 open cases, none closed",
+      "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://openpol-world.github.io/",
-      "source": "openpol-world.github.io",
-      "date": "2026-12-27"
+      "url": "https://study1central.pages.dev/",
+      "source": "study1central.pages.dev",
+      "date": "2026-12-28"
     },
     {
       "type": "待核实线索",
-      "title": "Security in the Age of AI – Communications of the ACM",
+      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
-      "source": "cacm.acm.org",
-      "date": "2026-12-27"
+      "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
+      "source": "burnguard.app.workbuddy.host",
+      "date": "2026-12-28"
     }
   ],
   "candidate_count": 12
