@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T03:00:03.018504+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:45:59.558948+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Voter Data, Meet Claude. Campaign Chat",
+      "title": "The day mathematics changed: the AI crisis [video]",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://campaignchat.ai/",
-      "source": "campaignchat.ai",
-      "date": "2026-12-28"
+      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "source": "www.youtube.com",
+      "date": "2026-12-29"
     },
     {
       "type": "待核实线索",
-      "title": "REST API for AI agents to delegate real-world tasks to human proxies",
+      "title": "7,644 handcrafted icons for designers, developers, and AI-powered workflows",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://proxysack.ai/for-developers",
-      "source": "proxysack.ai",
-      "date": "2026-12-28"
+      "url": "https://icons.stylokit.com/",
+      "source": "icons.stylokit.com",
+      "date": "2026-12-29"
     },
     {
       "type": "待核实线索",
-      "title": "High-performance telemetry platform for app traffic (Go, Rust, ClickHouse)",
+      "title": "Show HN: Distributed AI Inference",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/Aissamohammedi88/plateforme-observatoire2",
+      "url": "https://teale.com/",
+      "source": "teale.com",
+      "date": "2026-12-29"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
       "source": "github.com",
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
       "type": "待核实线索",
-      "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
-      "source": "iai.tv",
-      "date": "2026-12-28"
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "emeraldbook.org",
+      "date": "2026-12-29"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+      "title": "Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://study1central.pages.dev/",
-      "source": "study1central.pages.dev",
-      "date": "2026-12-28"
-    },
-    {
-      "type": "待核实线索",
-      "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
-      "source": "burnguard.app.workbuddy.host",
-      "date": "2026-12-28"
+      "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
+      "source": "datahyena.com",
+      "date": "2026-12-29"
     }
   ],
   "candidate_count": 12
