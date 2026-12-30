@@ -1,41 +1,83 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-29T19:58:11.334237+00:00",
-  "last_success_at": "2026-12-29T19:58:11.334237+00:00",
+  "attempted_at": "2026-12-30T06:29:00.971029+00:00",
+  "last_success_at": "2026-12-30T06:29:00.971029+00:00",
   "status": "ok",
   "sources": [
     {
       "topic": "Elon Musk",
       "url": "https://news.google.com/rss/search?q=%22Elon+Musk%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-29T19:58:11.334237+00:00"
+      "last_success_at": "2026-12-30T06:29:00.971029+00:00"
     },
     {
       "topic": "xAI",
       "url": "https://news.google.com/rss/search?q=%22xAI%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-29T19:58:11.334237+00:00"
+      "last_success_at": "2026-12-30T06:29:00.971029+00:00"
     },
     {
       "topic": "Tesla",
       "url": "https://news.google.com/rss/search?q=%22Tesla%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-29T19:58:11.334237+00:00"
+      "last_success_at": "2026-12-30T06:29:00.971029+00:00"
     },
     {
       "topic": "SpaceX",
       "url": "https://news.google.com/rss/search?q=%22SpaceX%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-29T19:58:11.334237+00:00"
+      "last_success_at": "2026-12-30T06:29:00.971029+00:00"
     },
     {
       "topic": "Neuralink",
       "url": "https://news.google.com/rss/search?q=%22Neuralink%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "last_success_at": "2026-12-29T19:58:11.334237+00:00"
+      "last_success_at": "2026-12-30T06:29:00.971029+00:00"
     }
   ],
   "items": [
+    {
+      "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tamUtVjNXblMtZk5SQkRvVUZVYUlnbTFCMmN5NTFGcnZjMkc4WWpScWl0WVVlYlllZlY1YTVKMGE4d2tBb2NwcWlMRWlPLWpJblZmVUJsZTl5M3Jmb2tNeXZwV1N4VS1uSU00Sm5wZkY?oc=5",
+      "source": "WSJ",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-30T02:00:00+00:00"
+    },
+    {
+      "title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip - Global News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0ZZcmRISFdQX0RJMVNDYTBTckFhWjBjUHdtRFVmS3RBd2h5c3lpX0tDbzlXUTJMVkZRRndjYTE2a1hmdEtseEdxMDlRUUJjUk1xQ1JpdUVtdVhXVHNYTy0tMXNScFpRYkZnUU9aZ1h2V2t1ZzMzQVFMc2JEcnJ4RzVOWlJJTGhQZmN0Nk1IY3QzbGZ4T1d2NnQyYnJTczVfUmVMZUhGWE01b0o1T19F?oc=5",
+      "source": "Global News",
+      "topic": "Neuralink",
+      "published_at": "2026-12-29T22:49:23+00:00"
+    },
+    {
+      "title": "Can You Invest in Neuralink Pre-IPO? Details & Alternatives - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazRYMFBVOFNTZl9lRWxHd08xZzJJVVY4Z01yTGoxS19OQUJMVExKRjdIY2lITzcteU4zUTJxS09Kd0EyQXhGY25qeDVqd3ZvMEw1dkpjc0FfMnM2QzV5bXJkdWlUWHdrbEh0T0RrZXQ4Z21xcEJTdTIzazJwZVJ3aVFNajJtdEdnNDQ5RklB?oc=5",
+      "source": "The Motley Fool",
+      "topic": "Neuralink",
+      "published_at": "2026-12-29T19:55:00+00:00"
+    },
+    {
+      "title": "US expands Tesla door handle probe to almost all vehicles in the country - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkFWajRuNTUyWHdqLXhxcExwQkZMMmJueGNMWXlaaWlwVDZJTmpkck12YXpMbmUzdHFiaFk2TVo1VkxLUjItVjRIXzNRQVAzZUdIbGtSR1RCTTlWM3N0QzRLbmhQMW0taHc1RmJZWlV3bTA4T0ZvUEM4dHRMQnlQTXBORVB5dWpGY3l2a0p0bFBoYklxMWIzb1loU2N5eDZ4N1dZTFYtQ2dveVBncUNRM1V5SlBacFYt0gG-AUFVX3lxTE1GOE41TWsxTGVTSWdnS3V5T1JVWmotajJsOUs3ZWxjaWNYRDRFMkY1U2xuV2VucjBNc2FtX1FKanlrR08zaEw4WWptQXNTNzJqYXJVSFZEVTRzdEZuaFY5QlJHR0lYaUhJR1ZrYllmYXZxT2VZaFlfTjdzREExSG55Ql9udlJ5dE04X3RENGFCVXBPV0hVQkh5VjJCZHBsMmtpcDFLX1BOM1ZhdkdhNmNNMnRsZmE1RENiWWxxcmc?oc=5",
+      "source": "Al Jazeera",
+      "topic": "Tesla",
+      "published_at": "2026-12-29T19:23:46+00:00"
+    },
+    {
+      "title": "Neuralink Clinical Participants Steering Wheelchairs With Thought - BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUstOFo0aTFNVFhOUnVPTUgyNGRoLWpWbS1BTkVWc3d4RDBvemg5UHJGN285OHY0SEFaTTZDZi1YZkVHWE9KblV6bGlaZ3hBS0NoQU5TMnRPWUhkd2thSjkzREFZa1VLUWdyMFlzY2ZKbFEwU1lhbURLX0Voc2JPQ09Nb1FabzNTajRmbllJTjJVNS1ZNHB2Y2FUdmZiUmFUNUE?oc=5",
+      "source": "BASENOR",
+      "topic": "Neuralink",
+      "published_at": "2026-12-29T19:06:09+00:00"
+    },
+    {
+      "title": "Nvidia took part in 139 investment deals in 2026, from OpenAI to Anthropic and xAI - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMVY0NnBUaUI3OXNiemYtRDlTTzhuQnd6Z0NWOU8xUFUxWEZzN3dWVnVPWEhpMmg0OTc1Q3lEbUhraUNYYldvV2FReFl5TlE5T1cwSEw1alRtU2hNWlEtTkNGaHAxdGI0NDkyT0JpbXpUWUkwRllhcUtkblFGM09hblpmaFgxbGZsZm9MSkJBZVoxUVdub1Z4dWdLenhrb1I0QlBBd0h1UXR3VEhJ?oc=5",
+      "source": "Arageek",
+      "topic": "xAI",
+      "published_at": "2026-12-29T18:41:31+00:00"
+    },
     {
       "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
@@ -51,7 +93,14 @@
       "published_at": "2026-12-29T17:05:25+00:00"
     },
     {
-      "title": "SpaceX Q3 Revenue Hits $14.6B as xAI, Cursor Reshape It - shattered.io",
+      "title": "Elon Musk Expands SpaceX Stock Giveaway After $2.8 Billion Gift - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJMbjJfa01xbUtNd29Gd2U5bXZib1BySEZBOWg5azdDTHFDaTlWdk1ybElxeDdyZVBjdUYzZERycFg3eDdTTUVjUTVyTWtFRURvT2dNUEFXcm91MVNKZk5uWEJUd0lJczhmdnZDODJ0VkJOcmE5WGItWVZhWjVGYk9zQ3UzVEM1UFFfYXc0dVJrQTVKWklfdGhLbw?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-29T16:20:18+00:00"
+    },
+    {
+      "title": "SpaceX 2026: $14.6B Q3 Revenue, xAI, Cursor, GPUs - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmxadTRRSVFkUjY4OVZBeVNmRjE1bC15OFhlT2xnQURSRm8wMkN5YzhGYzNyZDlVaF9lWVBRdzc2Qnd0OXE3WXRXRGlaWWNEZVRCTkF1MnpCMWxNRXJNbVRwQlA5a1c3TlliaWlBeEhKV21sWUdDNTF6SUpQeGxwREZscnRGVnY2SVVuN3BkSEd3UElLaWpz?oc=5",
       "source": "shattered.io",
       "topic": "xAI",
@@ -72,11 +121,11 @@
       "published_at": "2026-12-29T12:39:36+00:00"
     },
     {
-      "title": "US dramatically expands Tesla door handle investigation to include all 5 models - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXhvcW1VaFUwcUdTRlo4c3FZdUR3QXVWeE9RNHh0N09LSUt6amI4bkVOSnA2V0VMSk5UWmJjbkRDakNQT3AtVzlFMnJTYWJvcGJEMjJXRzZ1S0VKbFRFOHkybUVCZ1Y1aG9tVE9YaVRlZTdmamJRZlk0VmMxX0hZbGp3V2VqZGdQNDFDS2JvOHBlenVfcW1YQnV1ZnlHTFB5UTZ3TkdvVmNGLXdBQVNoQmtnYWpZRFZjOWc3T0xjODJScXFBeDdGX3pTUDd3VHhyV0JwQjlBQ2tiNXM?oc=5",
+      "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
       "source": "Yahoo Finance",
-      "topic": "Tesla",
-      "published_at": "2026-12-29T12:30:29+00:00"
+      "topic": "Elon Musk",
+      "published_at": "2026-12-29T12:36:58+00:00"
     },
     {
       "title": "xAI Built Codebench v5 After Grok 4.8 Found v4 Too Easy - BASENOR",
@@ -93,25 +142,11 @@
       "published_at": "2026-12-29T00:06:07+00:00"
     },
     {
-      "title": "US judge closes Musk, Tesla fund created through SEC settlement - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxnWXVwQTJMRUtvV2VleU9vaGtPSTRPMGNDNFdWRXROcHI5NHhUenQ4V0NLTWs0Ql8wX3dlUVpTNmd0TEphSkRYRW82TmFsZjloTnJyeEdQU1RBT2kzYXk1WE9ncnRZOVl3Z2ZuNFBKLVk0aXA3amtNbkhrRDZ4RzF5YVlhX25FWkJXS1lBSmppdWZ6UkMxWlJ0YWlkdWJHcE42UnV2X2FxTmItckNpQjhacTdjUQ?oc=5",
-      "source": "Reuters",
-      "topic": "Tesla",
-      "published_at": "2026-12-28T23:34:34+00:00"
-    },
-    {
       "title": "Oxtak Watch runs xAI's Grok Bot AI chatbot in a 4G LTE smartwatch - Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdldWeDZuaWZyQWdySE1hVW5CRDdfaWI4UTN6ejhjMUVjRFNkSGlqeVlaRmN4VVdIYVV3MXRHNFJGd0RxQjhUc1dKcjgyT3l2TlZ3RmVWbEo2N1JrdUNOeUJjaU55a0ZaSFAtRVBGUmtkUWJSX3UtZWxpUWhxN0xCRk14MUVWU2E2allTSDJOeEFZZE8wUEQwcEdLX1RQRXVYQkNaTG1vcVAzUkVqV2s0?oc=5",
       "source": "Notebookcheck",
       "topic": "xAI",
       "published_at": "2026-12-28T21:03:00+00:00"
-    },
-    {
-      "title": "What Credo Technology Group Holding (CRDO)'s xAI Network Upgrades Means For Shareholders - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3VkeWFvZklNaGY4QkgwQjlDcXhCS296NmlvUENDOTcxcWlsTGREYmtqRzRSY2NKaTJ0eDExZExrZHpIdllwTUpKMm43SnItZ2VrYlFGZk1GRHROdDItRmVMT3hYUXVRS01ESGRIWG1OWDdrQ0JfNFZfLUhpQ0dYRG5GdnJQSmNUazBDeW9OWURnSmt1MG51RHhlUnlncHBZSnVjWjZULVRxQk02OEIyTXhWbWVBanVEQnRLUmtwcnVpa2poWG43Zk1kQTllQ1dQUHA5d3QyRG9CNTdQVzBnYkQtNVhOSlhaeHRj0gHwAUFVX3lxTE93QXctSi1KbjlYZXRHNmlIeUtRbkctd1E1TWVCNG9tV0xFTkRFODhLdGpNYmljS2VCXzlicXlwa05NdWZXYlpuSFAzc0FWZ3I0QkdJVFRjSW8wT3JzMkVVN3VoZHA4TWxJc2NBaFJaX3FjSzVVZ0d5TjdIQkRxdkJmQ2x4QVRHbkdvMXZqMXhXM3lHaVI5RnZ0Wjc1amdKNkFMajhQbXJLdkN2ZkdPWExpdDgxVXFZTTdsOWF6Nk1yZ0stamdIanlnaUY0UjBueXZmaE1jamdubGJ0VHBSRHlrdmQydjhibUtYNDVEZXE4WQ?oc=5",
-      "source": "Simply Wall St",
-      "topic": "xAI",
-      "published_at": "2026-12-28T20:11:26+00:00"
     },
     {
       "title": "Tesla Drivers Love Their Cars. Why Elon Musk Wants to Stop Making Them. - Barron's",
@@ -126,6 +161,13 @@
       "source": "University of Miami",
       "topic": "Neuralink",
       "published_at": "2026-12-28T18:34:11+00:00"
+    },
+    {
+      "title": "Elon Musk laughed at China's BYD in 2011. Now it outsells Tesla in EVs and has 15 times as many active patents - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnpLMXFQcnBWZGJXc1VROG5faU5KMHh2bUF6S3k4STdjM3h4dEVqRFlLeEl2aVh0cGRiUEthVzM5NXhpcDRBSDVYWW1TQjhhUG4ydG1rYVhHczVPeDZyR2xKczg2NUVpRzVlcEZTd1pFdWxqZUdCR0RzcjhsSERwbQ?oc=5",
+      "source": "Fortune",
+      "topic": "Elon Musk",
+      "published_at": "2026-12-28T16:25:00+00:00"
     },
     {
       "title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. - Business Insider",
@@ -149,11 +191,25 @@
       "published_at": "2026-12-28T15:03:48+00:00"
     },
     {
+      "title": "USA: xAI faces potential fines over alleged water permit violations at its Mississippi data centre facilities - Business and Human Rights Centre",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTjYzZlBRMVVNTDRUa1R2ektjN3ZmeVQzZzZkMmFtc2piYkMwWkNJaERsSl9kQkU4ckVQb3hnVkx4V0pTdGJ1LVBfUThBamxZMGt2LUNYVEp3Vk5LLU54QTVaR04tYkppYi1xQmZqNVVmZlBicnpybmtPSmFUQldnTm5vTHRiLVVDN3FpRC12enFHcDItVXVSeF94dXAzMzJlb0YyVEZwQy1lZXo1LTlhSm9Od3FpZ3RfU3lEcWdpRlJUaWRIYzhmNXdSQi1OSl8xTFE2Y1FFQVZEd2IweHc?oc=5",
+      "source": "Business and Human Rights Centre",
+      "topic": "xAI",
+      "published_at": "2026-12-28T08:00:00+00:00"
+    },
+    {
       "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers - Stocktwits",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmxQT3pyQ1ZKNUxkNnZwemxTMERvbkVrX09fQnRBYnY2eElDZ2J0NXlObElsLWxvOEdsYWZBTU53VkdyLTlhcHI0YlNQQ1pTMWxzaDFEM3gydWRfbjBmUkFHeXRPa0ItSmlOMlZSSFVyMmRaejRGcWJPUVZhVm5DR3lqU1UwTEUyM3hBXzVSUGZxbWpGU0tjUGlGR3lXY2lOdHNFaWIyOGFSa1A3QmZXZ0pURWJqYmtmS2JZekdHR3ZoZw?oc=5",
       "source": "Stocktwits",
       "topic": "xAI",
       "published_at": "2026-12-28T07:05:00+00:00"
+    },
+    {
+      "title": "Where Will SpaceX Stock Be in 5 Years? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWi1Kb0RoNHdZeGU2aFBiaEFJa1pJQ0lPQ0hUNWZVMTRGcVpObVNMbC04YklPMjZMYU4xS19yM2FsRmVVMmhVa2d2amZ0UzlnQlpZbElwNjNuWFJmbWZ3aHZTei1YQlVrTVpmZDFSTlV0QjBUdFg0ZmJRZ2J5c3FPSkNFUmF5NkU?oc=5",
+      "source": "The Motley Fool",
+      "topic": "SpaceX",
+      "published_at": "2026-12-27T17:54:01+00:00"
     },
     {
       "title": "Elon Musk says SpaceX will donate more shares to Trump Accounts 'as soon as possible' - Business Insider",
@@ -167,7 +223,7 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
       "source": "Reuters",
       "topic": "SpaceX",
-      "published_at": "2026-12-27T02:29:00+00:00"
+      "published_at": "2026-12-27T02:34:15+00:00"
     },
     {
       "title": "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says - Fortune",
@@ -175,20 +231,6 @@
       "source": "Fortune",
       "topic": "Elon Musk",
       "published_at": "2026-12-26T14:28:00+00:00"
-    },
-    {
-      "title": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban O - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUVdFUlJtNVZhZ3FnX2JmQkkzalhQTFgzM0Y2NHJUZ054d3dnb0gzX0RRTVN5dFhtbGFqajRSUTVsNXBCekl0eXFaNS1VcmhUVmtmU1lNeEd4YmtPd1BzVVByYmMzSkRZVWwxSUVsY0ZBTDFoZTRFZHQwb2tKX2hpdmg1Rlg5WHpUbWpaMTVtVjNZc1ZTSEc3YkVqdmFtaGdYSjZyZ3lvUHVPVFZGX2didm5RejFWNVd0S1JHb2FTQkQ5dHd3X0Rna2pwY09ucEhwRzVpSElUWUt0cWVVU1AyVENEaW1ORDRtWFpyU183N3dVelhCakpTLUM0TQ?oc=5",
-      "source": "Benzinga",
-      "topic": "Neuralink",
-      "published_at": "2026-12-26T13:58:24+00:00"
-    },
-    {
-      "title": "Elon Musk Says AI Running on the Sun’s Power Could Be ‘Quadrillions More Than Human’ and He’s Already Building for It in Space - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZzN1anE0eEF5Y1czZ1ZDVmNsX1BHdzZFdHhZRFdCRVRXV2tWc0tNNnZsVXYtTy1WM09JdHRzbmlxMEtWYXZIUmZGYU5wSzNwRXNLU1ROdktqbFpCN3FUMGVxUTZ1WHZ1Tk1McnlGczhySU5haG1SZDJYenhfMVhNb0lNSTdJa1UzcC1VN2JQYXZrU3M?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-26T11:45:06+00:00"
     },
     {
       "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - The Motley Fool",
@@ -219,6 +261,13 @@
       "published_at": "2026-12-25T16:04:08+00:00"
     },
     {
+      "title": "Tesla’s new $29,990 car comes with an expensive catch - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTGRKTnluOEgyLVFUZWNhWUMwR2g2YXQ5ODNOZ2ltd2ZxeXFqcGs2aFpyd2RzbTI3NHBXWGxiLXI1cTlhX1BPUTF1M0plSHA2WHRMRk40N0RWaXJvTWJOSEo4ekFVVTBMd1VPd0hJZHhpNEFPY0xNbUFycWpaQmNYZ1VXbnF0YTUtX1NsbU0tNVhKWDExampyWGxzNnM2dlJkNUxyZGMwSzdhX1k?oc=5",
+      "source": "TheStreet",
+      "topic": "Tesla",
+      "published_at": "2026-12-25T16:03:00+00:00"
+    },
+    {
       "title": "'You are a traitor': Elon Musk attacks Central Coast congressman Jimmy Panetta - KSBW",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXZmS21WSHVFTkRJZU9oblBITU52emJDbms3aU5CaWJDWUFHdkhiU3ZuVjU4V2RoekZCY0dBaXNveG04SDRFRG01d1JXQzJ5VE1ubGZoN2RkNmVrTEFHdjh6RHpmTFM4d0haSkFwUV9KZjl0NklDcUUzNDNEbkRPcE9TNVlxcWRQTnBaekdGV0JaWkJKb1c5bkZZNlFHa1ZMOVJHbEY4VDMtTkh2bW5CaVRISQ?oc=5",
       "source": "KSBW",
@@ -233,11 +282,11 @@
       "published_at": "2026-12-24T19:58:41+00:00"
     },
     {
-      "title": "SourceX Recruits xAI and Turing Veterans for 2027 Push to Pay Businesses $1B+ a Year for AI Data - Detroit Free Press",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkw0MmpYTXNEMHEzcTlnLU5rYmJkY3hIY2NBd0NqMmVmd1VoWUw0T28tSU8yVlMxb2Nvc3U4R0ZkRUlsbFZzUHg5QlUwMFdLcHFxeHhQSDVvWXJYZmVyWWRueGlMOFpPempQY2RaMnIwcHp3Z1hNdTIzUzJzU3dTWkppM3lVVUVHSTcwVE8xVzdPZVd4YnFUWmlsRWdOTWVrUFd4MGhKVmNrQ2lkTjdMS3dtNEl5X2RaRGxFcEdNaXJFUkRQeWh6amV2Z1lwQUpsdVZmUkpvQWxCaHdG?oc=5",
-      "source": "Detroit Free Press",
+      "title": "SourceX Recruits xAI and Turing Veterans for 2027 Push to Pay Businesses $1B+ a Year for AI Data - Florida Today",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUm5wSlhhdXpWTXB0a3BKNTBRLVlFY3NtSUZ4U2VEMk1QMHRXTjZvcVUwWHI1UGdXUEhqWDBWUEdYZl9lMG90NGZDUF85cDVvU3J0akQwNmlKYXBlMi1zOUs0NkdVaHVFYTJMQWtWTkpDcm44cHNBWmtSU0QyZG95dFFxOTNpc3dFR0t2clpHVmtTcHNESVU1REhmQm5oUVdYRTNCc1RHTlZJQ2RmTnVob0E0LW41Q0FnRjZSQUFJeWQzSEpKU0cwWjNCdW1VcWJyWEd1WFdfNjJ6aGhYTFhFZWVvNWlLUQ?oc=5",
+      "source": "Florida Today",
       "topic": "xAI",
-      "published_at": "2026-12-24T16:48:07+00:00"
+      "published_at": "2026-12-24T16:50:11+00:00"
     },
     {
       "title": "Neuralink ALS Trial: Who Can Join and How It Works - Tesla North",
@@ -296,6 +345,13 @@
       "published_at": "2026-12-24T04:00:00+00:00"
     },
     {
+      "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses - Axios",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRV83ZG9Ma1dLX0dtWDlhNzQ2SkstZWljbktJNUtFeWlVZWxoa1BuYl9MbktMY0c0WTlXT3pyWXVtRm45Z0lpQ3Vld1RwM09xcXB2Q1NKZjJjeThpZ3lybm9DakVTd3VUQVdjR0ZUNVRfQ044RHhsUk5lMGwtMnM?oc=5",
+      "source": "Axios",
+      "topic": "SpaceX",
+      "published_at": "2026-12-24T00:11:44+00:00"
+    },
+    {
       "title": "xAI's Promised AI Game: Elon Musk's 2026 Deadline Nears - destroy all fanboys!",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10QzlKRUtQMjN3RU8wNjNfbGtTeVdXR0FBdmtXaHlIdFRHZDVDWUFsVlFiWkVhRnJ6dXhwQnNHalRVZ1R1WEtLU3ZDUVQwTVVPZ1Y2OGdLYXNfY19mVGY1Z0pxUkxaeUl1aTZYaUFZcXVNTkFlMzJv?oc=5",
       "source": "destroy all fanboys!",
@@ -308,13 +364,6 @@
       "source": "Yahoo Finance",
       "topic": "Tesla",
       "published_at": "2026-12-23T23:17:00+00:00"
-    },
-    {
-      "title": "Neuralink Patient Jake Schneider Builds and Plays Saxophone App With His Mind - BASENOR",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzZaQmlNSWlDLU1SS0R4TWJ6czdlcHU5WDVwWTRib25zT2J4TjM2QkdxZUVWRHVHQ0JwWkpXQlRiSHpNaEhCYmw1SGpHUVg3VDUybkNsZ0VoYUVwR3padm1CMVU0ZHJpaEFnNWFoRmdETDNiSjZFUkhuOUxMZWRaOGRmYzNXZlVkNEstNWhqNlFLNXdtNl9hRHlCNjE0R0dGVFNHMDRSRGdpSDRTdkpEWE9R?oc=5",
-      "source": "BASENOR",
-      "topic": "Neuralink",
-      "published_at": "2026-12-23T23:04:20+00:00"
     },
     {
       "title": "Elon Musk's Neuralink completes first brain implant in pivotal trial - TradingView",
@@ -343,6 +392,13 @@
       "source": "The Hill",
       "topic": "Tesla",
       "published_at": "2026-12-23T21:25:00+00:00"
+    },
+    {
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdkkxUVp4ZlNDRUhra0xJX1NWZXdMZ0VKanpXT3pCeWVUdENUQU1UWGlnM0N1ZVI4Tk1FWV9XRG1kVFFRbVFLXzhyMnAwMG52NVZFTUtEM2FzVkxSWi04NXJYUFUyT1NWaVdzSEhBN1hDRHVZbXczZUp3OVJTdmI4aVRxa3BwaGltSEJBeGhKVXdEQVNDMHVUNUc1RTFGa0FpdDgteDJ3U2stUG9QVUxYU1JHUjhYMjl3eGJ6VjRyVURSQQ?oc=5",
+      "source": "Ars Technica",
+      "topic": "SpaceX",
+      "published_at": "2026-12-23T21:00:50+00:00"
     },
     {
       "title": "SpaceX says it throttled Ukraine’s drone forces - Politico",
@@ -399,62 +455,6 @@
       "source": "Detroit Free Press",
       "topic": "Neuralink",
       "published_at": "2026-12-23T18:28:05+00:00"
-    },
-    {
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5",
-      "source": "CNBC",
-      "topic": "SpaceX",
-      "published_at": "2026-12-23T17:56:08+00:00"
-    },
-    {
-      "title": "Elon Musk Nears Trillionaire Status After SpaceX’s Starship Catch - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclBqMkEtUEpaS0F0b2FNRWgxMm9GeGJVOFgzUnlObjJ6UmVTbEM0TmxYZjl6a0p5Qi1rdmx6ZWtYUjBOZ1VkM05KTzB3bklITmotMm5zT3I4TTBNX3dYZkFUNGhDUzhRLVNjYjd1QWt2NkJiUmZRSVZmc2FGTG1TVjBvY1VKa1VIZW0wRUVIZFdZYVFqRGZXSUp3?oc=5",
-      "source": "Forbes",
-      "topic": "Elon Musk",
-      "published_at": "2026-12-23T17:48:45+00:00"
-    },
-    {
-      "title": "Used Cybertruck prices jump as Tesla prepares to end production - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0NMbnFwUmdhanUyekUzSWJQNzAtSnpPNWxhWFlIUTF2dlFrM29qNVBnVXBLYUx1SXJrNGJMLUNXVjBOa2NMcU1GVGw2Q05Jc3dBRXozNFlTVS1VMzRZWWo4ek9aOEhzamN6QXdmQm16c1ZoQTNqV1lnMElRNUVRRmxBN20?oc=5",
-      "source": "CBS News",
-      "topic": "Tesla",
-      "published_at": "2026-12-23T16:38:00+00:00"
-    },
-    {
-      "title": "SpaceX IPO (SPCX) Equity Research: $2 Trillion Valuation, Starlink, Starship, and xAI | Satellite Broadband and Reusable Launch Growth Create Historic Opportunity Through 2035 - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGhaZFc5Mzc2ZnVacU5hSVR0b2Z0R1hXdnVVZVZsZFlVNW05YVVxTk9vWXRweGdFc09CbDI2ZHNJQ2h0elZrS2F4bkhDOWR2c0xSeVZkYWFpdWVEZTZnc1czMFpTb0hnN1gzNGMtQTl5YnhhZnNYRDVzYWpGQVNQT0lxdWNlSTA?oc=5",
-      "source": "Yahoo Finance UK",
-      "topic": "xAI",
-      "published_at": "2026-12-23T15:41:00+00:00"
-    },
-    {
-      "title": "Elon Musk Says Neuralink’s Blindsight Brain Implant Is Ready for Its First Human, Pending FDA Approval - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN2xKYXEyc2xxazlUaHplem9zOU5fVUFoTm5zMGZuQ0Zxemh1UGs0eU8xN2I5NDg3UWF0RDdpUlhGSTZFQWRHZVNpRmRkdnVNQ1ktam1KSnc2OHd5cDBwQ2xheTdIWXBOSUFXWkVPcDdKdjJfeHRpQThmaTEzdjBrazdrc0IwczV1UG1LTzJQVGdHdzdz?oc=5",
-      "source": "Yahoo Tech",
-      "topic": "Neuralink",
-      "published_at": "2026-12-23T15:12:10+00:00"
-    },
-    {
-      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
-      "source": "Reuters",
-      "topic": "Tesla",
-      "published_at": "2026-12-23T14:29:54+00:00"
-    },
-    {
-      "title": "New Tesla Model Y and Model 3 in Europe are now V2L-capable - electrive.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0daRUVGTjVUX2dZWmJrM08teUxyQUtTRm54clhONVJKTVhtR3Q0S2dXbnRWRVVqMENOZnU2dlZHUzBDVGlMMFoyb2k3MEVvU0ZVNV95UlU1UFJlZE1CRjdLUllJd0x3b1dBM3ZkTlEySEpTUW5uUkZIQzNmMWU3aEhyeFZEQzAyTlBsUVdXRDU?oc=5",
-      "source": "electrive.com",
-      "topic": "Tesla",
-      "published_at": "2026-12-23T13:19:15+00:00"
-    },
-    {
-      "title": "a16z Funded Character.AI, xAI and Nudify Apps, TTP Report Says - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnB1YVRTclR2Y0phUXNPZ2lJNHQ0N0Y5OE40NWpTZmdaX2pDelVaMlR5NS1hbWczLV9IYlJ1c1hiNlhfSFVQUEhGRnQ3Z1RES0Z3ejBsaHRxcjZEeVJsTXFQRXhWbG54RW5aQXBYTEpBTXB1YXczSFk4N2ozWG5wbHFXOG4zbmZlVGpya2U2NA?oc=5",
-      "source": "AI Weekly",
-      "topic": "xAI",
-      "published_at": "2026-12-23T12:29:22+00:00"
     }
   ]
 }
