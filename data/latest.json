@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T04:45:59.558948+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:35:26.155215+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "The day mathematics changed: the AI crisis [video]",
+      "title": "Australian writer who won multiple literary prizes accused of wholesale AI use",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "source": "www.youtube.com",
-      "date": "2026-12-29"
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "source": "www.theguardian.com",
+      "date": "2026-12-30"
     },
     {
       "type": "待核实线索",
-      "title": "7,644 handcrafted icons for designers, developers, and AI-powered workflows",
+      "title": "Show HN: Wikis.ai – Ask once and compare answers from leading AI models",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://icons.stylokit.com/",
-      "source": "icons.stylokit.com",
-      "date": "2026-12-29"
+      "url": "https://www.wikis.ai",
+      "source": "www.wikis.ai",
+      "date": "2026-12-30"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Distributed AI Inference",
+      "title": "Auditing AI-Written SQL Is Hard. Try This No-Registration Website",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://teale.com/",
-      "source": "teale.com",
-      "date": "2026-12-29"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+      "url": "https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md",
       "source": "github.com",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
       "type": "待核实线索",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "title": "Photobooth Website Using MagicHour AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "source": "emeraldbook.org",
-      "date": "2026-12-29"
+      "url": "https://picstrip-photo-booth.vercel.app/",
+      "source": "picstrip-photo-booth.vercel.app",
+      "date": "2026-12-30"
     },
     {
       "type": "待核实线索",
-      "title": "Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did",
+      "title": "TasteShift: AI Recipe and Chef",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
-      "source": "datahyena.com",
-      "date": "2026-12-29"
+      "url": "https://tasteshift.applaunchpage.com",
+      "source": "tasteshift.applaunchpage.com",
+      "date": "2026-12-30"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://pulseagent.io/leaderboard",
+      "source": "pulseagent.io",
+      "date": "2026-12-30"
     }
   ],
   "candidate_count": 12
