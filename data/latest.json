@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T03:46:01.887331+00:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:52:55.639775+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Three counter-intuitive failures in production speech-to-text",
+      "title": "Chinese man was being human trafficked for $15,000. He asked ChatGPT for help",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://vomo.ai/research/production-multilingual-stt-pitfalls",
-      "source": "vomo.ai",
-      "date": "2026-12-31"
+      "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
+      "source": "apnews.com",
+      "date": "2027-01-01"
     },
     {
       "type": "待核实线索",
-      "title": "Running local AI models on my M1 MacBook Air",
+      "title": "Why AI Won't Kill Us by 2030, and Probably Ever",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://sashko.dev/local-ai-macbook-air/",
-      "source": "sashko.dev",
-      "date": "2026-12-31"
+      "url": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
+      "source": "skepticalpragmatist.substack.com",
+      "date": "2027-01-01"
     },
     {
       "type": "待核实线索",
-      "title": "Show HN: Sgyal – Local Metal GPU AI Agent with Air-Gap Lock and DeClaude Audit",
+      "title": "What will AI Programming look like in 5 Years? (2022) [video]",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://sgyal.ai/",
-      "source": "sgyal.ai",
-      "date": "2026-12-31"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Moore Threads S180 GPU touts RTX 5080-class performance with 96GB of VRAM",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-      "source": "www.tomshardware.com",
-      "date": "2026-12-31"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
-      "source": "gitverdict.dev",
-      "date": "2026-12-31"
-    },
-    {
-      "type": "待核实线索",
-      "title": "Chinese vs. Western interpretations of AI safety [video]",
-      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
-      "why": "需要阅读原文核实具体事实和影响。",
-      "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=4f1M99meWOo",
+      "url": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
       "source": "www.youtube.com",
-      "date": "2026-12-31"
+      "date": "2027-01-01"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Who Will Reign Supreme?",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://bsky.app/profile/aidarwinawards.bsky.social/post/3n5ywqdnfmc2p",
+      "source": "bsky.app",
+      "date": "2027-01-01"
+    },
+    {
+      "type": "待核实线索",
+      "title": "Claude's office suite is a logical step toward workplace slopification",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "www.theverge.com",
+      "date": "2027-01-01"
+    },
+    {
+      "type": "待核实线索",
+      "title": "A Review of the 2026 AI Predictions",
+      "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
+      "why": "需要阅读原文核实具体事实和影响。",
+      "action": "打开原文并记录三个关键事实。",
+      "url": "https://jonathannen.com/2026-ai-predictions-review/",
+      "source": "jonathannen.com",
+      "date": "2027-01-01"
     }
   ],
   "candidate_count": 12
