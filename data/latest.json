@@ -1,67 +1,67 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T03:52:55.639775+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:34:00.465706+00:00",
   "method": "headline-only, not independently verified",
   "stories": [
     {
       "type": "待核实线索",
-      "title": "Chinese man was being human trafficked for $15,000. He asked ChatGPT for help",
+      "title": "The model ran out of tokens before its first word",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
-      "source": "apnews.com",
-      "date": "2027-01-01"
+      "url": "https://blog.breatic.ai/when-thinking-uses-the-last-token/",
+      "source": "blog.breatic.ai",
+      "date": "2027-01-02"
     },
     {
       "type": "待核实线索",
-      "title": "Why AI Won't Kill Us by 2030, and Probably Ever",
+      "title": "LightSprint – Software factory for product teams",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
-      "source": "skepticalpragmatist.substack.com",
-      "date": "2027-01-01"
+      "url": "https://lightsprint.ai/",
+      "source": "lightsprint.ai",
+      "date": "2027-01-02"
     },
     {
       "type": "待核实线索",
-      "title": "What will AI Programming look like in 5 Years? (2022) [video]",
+      "title": "Reasons to be optimistic about software engineering and AI",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
-      "source": "www.youtube.com",
-      "date": "2027-01-01"
+      "url": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+      "source": "www.seangoedecke.com",
+      "date": "2027-01-02"
     },
     {
       "type": "待核实线索",
-      "title": "Who Will Reign Supreme?",
+      "title": "Show HN: Vision X",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://bsky.app/profile/aidarwinawards.bsky.social/post/3n5ywqdnfmc2p",
-      "source": "bsky.app",
-      "date": "2027-01-01"
+      "url": "https://github.com/mrdulasolutions/VisionX",
+      "source": "github.com",
+      "date": "2027-01-02"
     },
     {
       "type": "待核实线索",
-      "title": "Claude's office suite is a logical step toward workplace slopification",
+      "title": "Show HN: Mushroom Designer",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "www.theverge.com",
-      "date": "2027-01-01"
+      "url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+      "source": "benwinding.com",
+      "date": "2027-01-02"
     },
     {
       "type": "待核实线索",
-      "title": "A Review of the 2026 AI Predictions",
+      "title": "A.I. Coaxes Us to Turn Off Our Brains. We May Not Be Able to Turn Them Back On",
       "summary": "根据新闻标题发现的最新线索，尚未阅读全文。",
       "why": "需要阅读原文核实具体事实和影响。",
       "action": "打开原文并记录三个关键事实。",
-      "url": "https://jonathannen.com/2026-ai-predictions-review/",
-      "source": "jonathannen.com",
-      "date": "2027-01-01"
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "source": "www.nytimes.com",
+      "date": "2027-01-02"
     }
   ],
   "candidate_count": 12
